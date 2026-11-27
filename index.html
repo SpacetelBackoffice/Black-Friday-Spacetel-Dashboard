@@ -5,71 +5,195 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Black Friday - Spacetel Dashboard</title>
 <style>
-body{font-family:Arial,sans-serif;background:#0f172a;color:#fff;margin:0;padding:16px}
+body{font-family:Arial,sans-serif;background:#0f172a;color:#fff;margin:0;padding:14px}
 h1{font-size:22px;margin:0} p{color:#94a3b8}
-.card{background:#1e293b;border-radius:16px;padding:16px;margin-top:16px}
-.big{font-size:52px;font-weight:900} .green{color:#22c55e}
+.card{background:#1e293b;border-radius:16px;padding:16px;margin-top:14px}
+.big{font-size:52px;font-weight:900}
 .bar{height:22px;background:#334155;border-radius:99px;overflow:hidden}
 .fill{height:100%;background:linear-gradient(90deg,#22c55e,#a3e635)}
+.miniBar{height:10px;background:#334155;border-radius:99px;overflow:hidden;margin-top:6px}
+.miniFill{height:100%;background:#22c55e}
 table{width:100%;border-collapse:collapse} td,th{padding:10px;border-bottom:1px solid #334155;text-align:left;font-size:14px}
 .badge{background:#22c55e;color:#000;padding:4px 8px;border-radius:99px;font-weight:700;font-size:12px}
-input{width:100%;padding:10px;border-radius:10px;border:0;margin-top:10px}
+input,select{width:100%;padding:10px;border-radius:10px;border:0;margin-top:8px;box-sizing:border-box}
+/* TABS */
+.tabs{display:flex;gap:8px;overflow:auto;margin-top:14px;padding-bottom:4px}
+.tabBtn{white-space:nowrap;background:#1e293b;color:#cbd5e1;border:1px solid #334155;padding:12px 18px;border-radius:99px;font-weight:700;cursor:pointer}
+.tabBtn.active{background:#22c55e;color:#000;border-color:#22c55e}
+.tabPage{display:none} .tabPage.active{display:block}
+/* FILTERS */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.drop{position:relative;flex:1;min-width:140px}
+.dropBtn{width:100%;background:#334155;color:#fff;border:0;padding:12px;border-radius:12px;text-align:left;font-weight:700;cursor:pointer}
+.dropMenu{display:none;position:absolute;left:0;right:0;top:46px;background:#1e293b;border:1px solid #475569;border-radius:12px;z-index:99;max-height:220px;overflow:auto;padding:8px}
+.drop.open .dropMenu{display:block}
+.opt{display:flex;gap:8px;align-items:center;padding:8px;font-size:14px}
+.opt input{width:auto;margin:0}
+.chip{display:inline-block;background:#22c55e;color:#000;font-size:11px;font-weight:700;padding:2px 7px;border-radius:99px;margin:2px}
+.clearBtn{background:#ef4444;color:#fff;border:0;padding:12px 16px;border-radius:12px;font-weight:700}
+.pctGood{color:#22c55e;font-weight:800} .pctMid{color:#facc15;font-weight:800} .pctLow{color:#f87171;font-weight:800}
 </style>
 </head>
 <body>
 <h1>🔥 Black Friday - Spacetel Dashboard</h1>
 <p id="updated">Loading...</p>
 
+<!-- TABS -->
+<div class="tabs">
+<button class="tabBtn active" onclick="showTab('dashboard',this)">📊 Dashboard</button>
+<button class="tabBtn" onclick="showTab('region',this)">🌍 Region</button>
+<button class="tabBtn" onclick="showTab('market',this)">🏪 Market</button>
+<button class="tabBtn" onclick="showTab('manager',this)">👤 Area Manager</button>
+<button class="tabBtn" onclick="showTab('stores',this)">🏬 Stores</button>
+</div>
+
+<!-- DASHBOARD TAB -->
+<div id="page-dashboard" class="tabPage active">
+<div class="card" style="padding:12px">
+<div style="display:flex;justify-content:space-between;align-items:center"><b>🔎 Filters - Multi Select</b><button class="clearBtn" onclick="clearAll()">Clear All</button></div>
+<div class="filters">
+<div class="drop" id="dRegion"><button class="dropBtn" onclick="toggleDrop('dRegion')">Region ▾ <span id="cRegion"></span></button><div class="dropMenu" id="mRegion"></div></div>
+<div class="drop" id="dMarket"><button class="dropBtn" onclick="toggleDrop('dMarket')">Market ▾ <span id="cMarket"></span></button><div class="dropMenu" id="mMarket"></div></div>
+<div class="drop" id="dManager"><button class="dropBtn" onclick="toggleDrop('dManager')">Area Manager ▾ <span id="cManager"></span></button><div class="dropMenu" id="mManager"></div></div>
+<div class="drop" id="dStore"><button class="dropBtn" onclick="toggleDrop('dStore')">Store Names ▾ <span id="cStore"></span></button><div class="dropMenu" id="mStore"></div></div>
+</div>
+<div id="activeFilters" style="margin-top:10px"></div>
+</div>
+
 <div class="card">
-<div>ACTIVATIONS</div>
+<div>ACTIVATIONS <span id="filterNote" style="color:#22c55e;font-size:12px"></span></div>
 <div class="big"><span id="total">-</span> <span style="font-size:20px;color:#94a3b8">/ <span id="target">1400</span></span></div>
 <div class="bar"><div class="fill" id="fill" style="width:0%"></div></div>
 <p><span id="pct">0%</span> to Goal &nbsp;|&nbsp; Remaining: <b id="remain">-</b></p>
 </div>
-
 <div class="card"><h3>Plan Breakdown</h3><div id="plans">Loading...</div></div>
 <div class="card"><h3>Top Devices</h3><div id="devices">Loading...</div></div>
-<div class="card">
-<h3>Store Leaderboard - <span id="storeCount">-</span> Stores</h3>
-<input id="search" placeholder="Search store / code..." onkeyup="filter()">
-<table><thead><tr><th>#</th><th>Store</th><th>Activations</th></tr></thead><tbody id="lb"></tbody></table>
+</div>
+
+<!-- REGION TAB -->
+<div id="page-region" class="tabPage">
+<div class="card"><h3>🌍 Region - % to Goal</h3><p>Target split by stores in each region (Total Goal 1400)</p>
+<table><thead><tr><th>Region</th><th>Stores</th><th>Activations</th><th>Target</th><th>% to Goal</th><th>Remaining</th></tr></thead><tbody id="tblRegion"></tbody></table></div>
+</div>
+
+<!-- MARKET TAB -->
+<div id="page-market" class="tabPage">
+<div class="card"><h3>🏪 Market - % to Goal</h3>
+<input id="searchMarket" placeholder="Search market..." onkeyup="renderAll()">
+<table><thead><tr><th>Market</th><th>Stores</th><th>Activations</th><th>Target</th><th>% to Goal</th><th>Remaining</th></tr></thead><tbody id="tblMarket"></tbody></table></div>
+</div>
+
+<!-- MANAGER TAB -->
+<div id="page-manager" class="tabPage">
+<div class="card"><h3>👤 Area Manager - % to Goal</h3>
+<input id="searchManager" placeholder="Search area manager..." onkeyup="renderAll()">
+<table><thead><tr><th>Area Manager</th><th>Stores</th><th>Activations</th><th>Target</th><th>% to Goal</th><th>Remaining</th></tr></thead><tbody id="tblManager"></tbody></table></div>
+</div>
+
+<!-- STORES TAB -->
+<div id="page-stores" class="tabPage">
+<div class="card"><h3>🏬 Stores - % to Goal</h3>
+<input id="search" placeholder="Search store / code / region / market / manager..." onkeyup="renderAll()">
+<table><thead><tr><th>#</th><th>Store</th><th>Region / Market / AM</th><th>Activations</th><th>Target</th><th>% to Goal</th><th>Remaining</th></tr></thead><tbody id="lb"></tbody></table></div>
 </div>
 
 <script>
-let allStores=[];
+let allStores=[], allData=null;
+let sel={region:new Set(),market:new Set(),manager:new Set(),store:new Set()};
+const TOTAL_GOAL=1400;
+function showTab(name,btn){ document.querySelectorAll('.tabPage').forEach(p=>p.classList.remove('active')); document.getElementById('page-'+name).classList.add('active'); document.querySelectorAll('.tabBtn').forEach(b=>b.classList.remove('active')); btn.classList.add('active'); }
+function toggleDrop(id){ document.querySelectorAll('.drop').forEach(d=>{ if(d.id!==id) d.classList.remove('open') }); document.getElementById(id).classList.toggle('open'); }
+document.addEventListener('click',e=>{ if(!e.target.closest('.drop')) document.querySelectorAll('.drop').forEach(d=>d.classList.remove('open')) });
+
 async function load(){
  try{
   const r=await fetch('data.json?t='+Date.now());
-  const d=await r.json();
-  let calcTotal = d.total ?? d.Total ?? d.total_activations ?? d.activations ?? 0; if(!calcTotal && d.plan_totals){ calcTotal = Object.values(d.plan_totals).reduce((a,b)=>a+b,0); } if(!calcTotal && d.PlanTotals){ calcTotal = Object.values(d.PlanTotals).reduce((a,b)=>a+b,0); } document.getElementById('total').textContent=calcTotal;
-  document.getElementById('target').textContent=d.target||1400;
-  const pct=((calcTotal||0)/(d.target||1400)*100);
-  document.getElementById('pct').textContent=pct.toFixed(1)+'%';
-  document.getElementById('fill').style.width=Math.min(pct,100)+'%';
-  document.getElementById('remain').textContent=(d.target||1400)-(d.total||0);
+  const d=await r.json(); allData=d;
+  let stores=d.stores||d.leaderboard||d.store_leaderboard||[];
+  allStores=stores.map(s=>({
+    name:s.name||s.store||s.store_name||'',
+    code:s.code||s.store_code||'',
+    count:s.count||s.total||s.activations||0,
+    region:s.region||s.Region||s.zone||'Unknown',
+    market:s.market||s.Market||s.city||'Unknown',
+    manager:s.manager||s.area_manager||s.AreaManager||s.am||'Unknown',
+    target:s.target||s.goal||null
+  }));
   document.getElementById('updated').textContent='Last Updated: '+(d.updated||d.last_updated||new Date().toLocaleString());
-  // plans
+  buildMenus(); renderAll();
   let plans=d.plan_totals||d.plans||d.PlanTotals||{};
   document.getElementById('plans').innerHTML=Object.entries(plans).map(([k,v])=>`<div style="display:flex;justify-content:space-between;padding:6px 0"><span>${k}</span><b>${v}</b></div>`).join('')||'No data';
-  // devices
   let devs=d.top_devices||d.devices||[];
   document.getElementById('devices').innerHTML=devs.map(x=>`<div style="display:flex;justify-content:space-between;padding:6px 0"><span>${x.model||x.name}</span><b>${x.count}</b></div>`).join('')||'No data';
-  // stores - try multiple keys
-  allStores=d.stores||d.leaderboard||d.store_leaderboard||[];
-  if(allStores.length && typeof allStores[0]==='object' && !allStores[0].name && allStores[0].store){
-    allStores=allStores.map(s=>({name:s.store,code:s.code||'',count:s.count||s.total||0}));
+ }catch(e){document.getElementById('updated').textContent='Could not load data.json';}
+}
+function uniq(k){ return [...new Set(allStores.map(s=>s[k]))].sort(); }
+function buildMenus(){
+  const map={region:'mRegion',market:'mMarket',manager:'mManager',store:'mStore'};
+  for(let k in map){
+    let vals = k==='store' ? uniq('name') : uniq(k);
+    document.getElementById(map[k]).innerHTML = vals.map(v=>`<label class="opt"><input type="checkbox" value="${v.replace(/"/g,'')}" onchange="onCheck('${k}',this)"> ${v}</label>`).join('');
   }
-  document.getElementById('storeCount').textContent=allStores.length;
-  render(allStores);
- }catch(e){document.getElementById('updated').textContent='Could not load data.json - upload it first';}
 }
-function render(list){
- document.getElementById('lb').innerHTML=list.sort((a,b)=>b.count-a.count).map((s,i)=>`<tr><td>${i+1}</td><td><b>${s.name||s.store||''}</b><br><small style="color:#94a3b8">${s.code||''}</small></td><td><span class="badge">${s.count||s.total||0}</span></td></tr>`).join('');
+function onCheck(key,el){ if(el.checked) sel[key].add(el.value); else sel[key].delete(el.value); renderAll(); }
+function isFiltered(){ return sel.region.size||sel.market.size||sel.manager.size||sel.store.size; }
+function getFiltered(){
+  const q=(document.getElementById('search')?.value||'').toLowerCase();
+  return allStores.filter(s=>{
+    if(sel.region.size && !sel.region.has(s.region)) return false;
+    if(sel.market.size && !sel.market.has(s.market)) return false;
+    if(sel.manager.size && !sel.manager.has(s.manager)) return false;
+    if(sel.store.size && !sel.store.has(s.name)) return false;
+    if(q && !JSON.stringify(s).toLowerCase().includes(q)) return false;
+    return true;
+  });
 }
-function filter(){
- const q=document.getElementById('search').value.toLowerCase();
- render(allStores.filter(s=>JSON.stringify(s).toLowerCase().includes(q)));
+function pctClass(p){ return p>=75?'pctGood':p>=40?'pctMid':'pctLow'; }
+// Group by key -> table rows with % to goal
+function groupTable(list, key, tbodyId, searchId){
+  let groups={};
+  list.forEach(s=>{ let k=s[key]||'Unknown'; if(!groups[k]) groups[k]={name:k,stores:0,act:0,target:0}; groups[k].stores++; groups[k].act+=s.count; if(s.target) groups[k].target+=s.target; });
+  let totalStores=list.length||1;
+  let arr=Object.values(groups).map(g=>{
+    // If no explicit target in data.json, split 1400 by store count
+    if(!g.target) g.target=Math.round(TOTAL_GOAL * g.stores / totalStores);
+    g.pct=g.target? (g.act/g.target*100):0; g.rem=Math.max(g.target-g.act,0); return g;
+  }).sort((a,b)=>b.act-a.act);
+  let q=(document.getElementById(searchId)?.value||'').toLowerCase();
+  if(q) arr=arr.filter(g=>g.name.toLowerCase().includes(q));
+  document.getElementById(tbodyId).innerHTML=arr.map(g=>`<tr><td><b>${g.name}</b></td><td>${g.stores}</td><td><span class="badge">${g.act}</span></td><td>${g.target}</td><td><span class="${pctClass(g.pct)}">${g.pct.toFixed(1)}%</span><div class="miniBar"><div class="miniFill" style="width:${Math.min(g.pct,100)}%"></div></div></td><td>${g.rem}</td></tr>`).join('')||'<tr><td colspan="6">No data</td></tr>';
 }
+function renderAll(){
+  let filtered=getFiltered();
+  let overallTotal = allData ? (allData.total ?? allData.Total ?? allData.total_activations ?? Object.values(allData.plan_totals||{}).reduce((a,b)=>a+b,0)) : 0;
+  let showTotal = isFiltered() ? filtered.reduce((a,s)=>a+s.count,0) : overallTotal;
+  document.getElementById('total').textContent=showTotal;
+  document.getElementById('target').textContent=TOTAL_GOAL;
+  let pct=showTotal/TOTAL_GOAL*100;
+  document.getElementById('pct').textContent=pct.toFixed(1)+'%';
+  document.getElementById('fill').style.width=Math.min(pct,100)+'%';
+  document.getElementById('remain').textContent=TOTAL_GOAL-showTotal;
+  document.getElementById('filterNote').textContent=isFiltered()?' (Filtered)':'';
+  document.getElementById('cRegion').textContent=sel.region.size?`(${sel.region.size})`:'';
+  document.getElementById('cMarket').textContent=sel.market.size?`(${sel.market.size})`:'';
+  document.getElementById('cManager').textContent=sel.manager.size?`(${sel.manager.size})`:'';
+  document.getElementById('cStore').textContent=sel.store.size?`(${sel.store.size})`:'';
+  let chips=[]; sel.region.forEach(v=>chips.push(`<span class="chip">Region: ${v}</span>`)); sel.market.forEach(v=>chips.push(`<span class="chip">Market: ${v}</span>`)); sel.manager.forEach(v=>chips.push(`<span class="chip">AM: ${v}</span>`)); sel.store.forEach(v=>chips.push(`<span class="chip">Store: ${v}</span>`));
+  document.getElementById('activeFilters').innerHTML=chips.join(' ')||'<span style="color:#94a3b8;font-size:13px">Showing: All Regions • All Markets • All Managers • All Stores</span>';
+  // Region / Market / Manager tables use filtered list so filters affect all tabs
+  groupTable(filtered,'region','tblRegion','');
+  groupTable(filtered,'market','tblMarket','searchMarket');
+  groupTable(filtered,'manager','tblManager','searchManager');
+  // Stores table with % to goal per store
+  let totalStores = allStores.length||1;
+  let storeRows=filtered.sort((a,b)=>b.count-a.count).map((s,i)=>{
+    let t = s.target || Math.round(TOTAL_GOAL/totalStores);
+    let p = t? s.count/t*100:0;
+    return `<tr><td>${i+1}</td><td><b>${s.name}</b><br><small style="color:#94a3b8">${s.code}</small></td><td><small>${s.region}<br>${s.market}<br>${s.manager}</small></td><td><span class="badge">${s.count}</span></td><td>${t}</td><td><span class="${pctClass(p)}">${p.toFixed(1)}%</span><div class="miniBar"><div class="miniFill" style="width:${Math.min(p,100)}%"></div></div></td><td>${Math.max(t-s.count,0)}</td></tr>`;
+  }).join('');
+  document.getElementById('lb').innerHTML=storeRows||'<tr><td colspan="7">No stores match filters</td></tr>';
+}
+function clearAll(){ sel={region:new Set(),market:new Set(),manager:new Set(),store:new Set()}; document.querySelectorAll('.dropMenu input').forEach(c=>c.checked=false); const s=document.getElementById('search'); if(s) s.value=''; renderAll(); }
 load(); setInterval(load,60000);
 </script>
 </body>
