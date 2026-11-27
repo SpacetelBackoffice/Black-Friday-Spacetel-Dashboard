@@ -15,13 +15,12 @@ h1{font-size:22px;margin:0} p{color:#94a3b8}
 .miniFill{height:100%;background:#22c55e}
 table{width:100%;border-collapse:collapse} td,th{padding:10px;border-bottom:1px solid #334155;text-align:left;font-size:14px}
 .badge{background:#22c55e;color:#000;padding:4px 8px;border-radius:99px;font-weight:700;font-size:12px}
+.badgeZero{background:#ef4444;color:#fff;padding:4px 8px;border-radius:99px;font-weight:700;font-size:12px}
 input,select{width:100%;padding:10px;border-radius:10px;border:0;margin-top:8px;box-sizing:border-box}
-/* TABS */
 .tabs{display:flex;gap:8px;overflow:auto;margin-top:14px;padding-bottom:4px}
-.tabBtn{white-space:nowrap;background:#1e293b;color:#cbd5e1;border:1px solid #334155;padding:12px 18px;border-radius:99px;font-weight:700;cursor:pointer}
+.tabBtn{white-space:nowrap;background:#1e293b;color:#cbd5e1;border:1px solid #334155;padding:12px 16px;border-radius:99px;font-weight:700;cursor:pointer}
 .tabBtn.active{background:#22c55e;color:#000;border-color:#22c55e}
 .tabPage{display:none} .tabPage.active{display:block}
-/* FILTERS */
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
 .drop{position:relative;flex:1;min-width:140px}
 .dropBtn{width:100%;background:#334155;color:#fff;border:0;padding:12px;border-radius:12px;text-align:left;font-weight:700;cursor:pointer}
@@ -38,16 +37,16 @@ input,select{width:100%;padding:10px;border-radius:10px;border:0;margin-top:8px;
 <h1>🔥 Black Friday - Spacetel Dashboard</h1>
 <p id="updated">Loading...</p>
 
-<!-- TABS -->
 <div class="tabs">
 <button class="tabBtn active" onclick="showTab('dashboard',this)">📊 Dashboard</button>
 <button class="tabBtn" onclick="showTab('region',this)">🌍 Region</button>
 <button class="tabBtn" onclick="showTab('market',this)">🏪 Market</button>
 <button class="tabBtn" onclick="showTab('manager',this)">👤 Area Manager</button>
 <button class="tabBtn" onclick="showTab('stores',this)">🏬 Stores</button>
+<button class="tabBtn" onclick="showTab('zero',this)">🚨 0 Acts (<span id="zeroCountTop">0</span>)</button>
 </div>
 
-<!-- DASHBOARD TAB -->
+<!-- DASHBOARD -->
 <div id="page-dashboard" class="tabPage active">
 <div class="card" style="padding:12px">
 <div style="display:flex;justify-content:space-between;align-items:center"><b>🔎 Filters - Multi Select</b><button class="clearBtn" onclick="clearAll()">Clear All</button></div>
@@ -64,37 +63,45 @@ input,select{width:100%;padding:10px;border-radius:10px;border:0;margin-top:8px;
 <div>ACTIVATIONS <span id="filterNote" style="color:#22c55e;font-size:12px"></span></div>
 <div class="big"><span id="total">-</span> <span style="font-size:20px;color:#94a3b8">/ <span id="target">1400</span></span></div>
 <div class="bar"><div class="fill" id="fill" style="width:0%"></div></div>
-<p><span id="pct">0%</span> to Goal &nbsp;|&nbsp; Remaining: <b id="remain">-</b></p>
+<p><span id="pct">0%</span> to Goal &nbsp;|&nbsp; Remaining: <b id="remain">-</b> &nbsp;|&nbsp; Stores with 0 Acts: <b id="zeroInline" style="color:#f87171">-</b></p>
 </div>
 <div class="card"><h3>Plan Breakdown</h3><div id="plans">Loading...</div></div>
 <div class="card"><h3>Top Devices</h3><div id="devices">Loading...</div></div>
 </div>
 
-<!-- REGION TAB -->
+<!-- REGION -->
 <div id="page-region" class="tabPage">
-<div class="card"><h3>🌍 Region - % to Goal</h3><p>Target split by stores in each region (Total Goal 1400)</p>
-<table><thead><tr><th>Region</th><th>Stores</th><th>Activations</th><th>Target</th><th>% to Goal</th><th>Remaining</th></tr></thead><tbody id="tblRegion"></tbody></table></div>
+<div class="card"><h3>🌍 Region - Contribution % to 1400</h3>
+<table><thead><tr><th>Region</th><th>Stores</th><th>Activations</th><th>Contribution %</th></tr></thead><tbody id="tblRegion"></tbody></table></div>
 </div>
 
-<!-- MARKET TAB -->
+<!-- MARKET -->
 <div id="page-market" class="tabPage">
-<div class="card"><h3>🏪 Market - % to Goal</h3>
+<div class="card"><h3>🏪 Market - Contribution % to 1400</h3>
 <input id="searchMarket" placeholder="Search market..." onkeyup="renderAll()">
-<table><thead><tr><th>Market</th><th>Stores</th><th>Activations</th><th>Target</th><th>% to Goal</th><th>Remaining</th></tr></thead><tbody id="tblMarket"></tbody></table></div>
+<table><thead><tr><th>Market</th><th>Stores</th><th>Activations</th><th>Contribution %</th></tr></thead><tbody id="tblMarket"></tbody></table></div>
 </div>
 
-<!-- MANAGER TAB -->
+<!-- MANAGER -->
 <div id="page-manager" class="tabPage">
-<div class="card"><h3>👤 Area Manager - % to Goal</h3>
+<div class="card"><h3>👤 Area Manager - Contribution % to 1400</h3>
 <input id="searchManager" placeholder="Search area manager..." onkeyup="renderAll()">
-<table><thead><tr><th>Area Manager</th><th>Stores</th><th>Activations</th><th>Target</th><th>% to Goal</th><th>Remaining</th></tr></thead><tbody id="tblManager"></tbody></table></div>
+<table><thead><tr><th>Area Manager</th><th>Stores</th><th>Activations</th><th>Contribution %</th></tr></thead><tbody id="tblManager"></tbody></table></div>
 </div>
 
-<!-- STORES TAB -->
+<!-- STORES -->
 <div id="page-stores" class="tabPage">
-<div class="card"><h3>🏬 Stores - % to Goal</h3>
+<div class="card"><h3>🏬 Stores - Contribution % to 1400</h3>
 <input id="search" placeholder="Search store / code / region / market / manager..." onkeyup="renderAll()">
-<table><thead><tr><th>#</th><th>Store</th><th>Region / Market / AM</th><th>Activations</th><th>Target</th><th>% to Goal</th><th>Remaining</th></tr></thead><tbody id="lb"></tbody></table></div>
+<table><thead><tr><th>#</th><th>Store</th><th>Region / Market / AM</th><th>Activations</th><th>Contribution %</th></tr></thead><tbody id="lb"></tbody></table></div>
+</div>
+
+<!-- ZERO ACTS -->
+<div id="page-zero" class="tabPage">
+<div class="card"><h3>🚨 Stores with 0 Acts - <span id="zeroCount">0</span> Stores</h3>
+<p>124 CSBF stores MINUS stores with activations. Needs follow-up.</p>
+<input id="searchZero" placeholder="Search 0-acts store / region / market / manager..." onkeyup="renderAll()">
+<table><thead><tr><th>#</th><th>Store</th><th>Region</th><th>Market</th><th>Area Manager</th><th>Activations</th><th>Contribution %</th></tr></thead><tbody id="tblZero"></tbody></table></div>
 </div>
 
 <script>
@@ -116,8 +123,7 @@ async function load(){
     count:s.count||s.total||s.activations||0,
     region:s.region||s.Region||s.zone||'Unknown',
     market:s.market||s.Market||s.city||'Unknown',
-    manager:s.manager||s.area_manager||s.AreaManager||s.am||'Unknown',
-    target:s.target||s.goal||null
+    manager:s.manager||s.area_manager||s.AreaManager||s.am||'Unknown'
   }));
   document.getElementById('updated').textContent='Last Updated: '+(d.updated||d.last_updated||new Date().toLocaleString());
   buildMenus(); renderAll();
@@ -129,39 +135,33 @@ async function load(){
 }
 function uniq(k){ return [...new Set(allStores.map(s=>s[k]))].sort(); }
 function buildMenus(){
+  // Use all_stores for filter options so 0-act stores also appear in filters
+  let source = (allData && allData.all_stores && allData.all_stores.length) ? allData.all_stores.map(s=>({region:s.region||'Unknown', market:s.market||'Unknown', manager:s.manager||'Unknown', name:s.name||s.store||''})) : allStores;
   const map={region:'mRegion',market:'mMarket',manager:'mManager',store:'mStore'};
   for(let k in map){
-    let vals = k==='store' ? uniq('name') : uniq(k);
-    document.getElementById(map[k]).innerHTML = vals.map(v=>`<label class="opt"><input type="checkbox" value="${v.replace(/"/g,'')}" onchange="onCheck('${k}',this)"> ${v}</label>`).join('');
+    let vals = [...new Set(source.map(s=>s[k]))].sort();
+    document.getElementById(map[k]).innerHTML = vals.map(v=>`<label class="opt"><input type="checkbox" value="${String(v).replace(/"/g,'')}" onchange="onCheck('${k}',this)"> ${v}</label>`).join('');
   }
 }
 function onCheck(key,el){ if(el.checked) sel[key].add(el.value); else sel[key].delete(el.value); renderAll(); }
 function isFiltered(){ return sel.region.size||sel.market.size||sel.manager.size||sel.store.size; }
 function getFiltered(){
-  const q=(document.getElementById('search')?.value||'').toLowerCase();
   return allStores.filter(s=>{
     if(sel.region.size && !sel.region.has(s.region)) return false;
     if(sel.market.size && !sel.market.has(s.market)) return false;
     if(sel.manager.size && !sel.manager.has(s.manager)) return false;
     if(sel.store.size && !sel.store.has(s.name)) return false;
-    if(q && !JSON.stringify(s).toLowerCase().includes(q)) return false;
     return true;
   });
 }
-function pctClass(p){ return p>=75?'pctGood':p>=40?'pctMid':'pctLow'; }
-// Group by key -> table rows with % to goal
+function pctClass(p){ return p>=2?'pctGood':p>=0.5?'pctMid':'pctLow'; }
 function groupTable(list, key, tbodyId, searchId){
   let groups={};
-  list.forEach(s=>{ let k=s[key]||'Unknown'; if(!groups[k]) groups[k]={name:k,stores:0,act:0,target:0}; groups[k].stores++; groups[k].act+=s.count; if(s.target) groups[k].target+=s.target; });
-  let totalStores=list.length||1;
-  let arr=Object.values(groups).map(g=>{
-    // If no explicit target in data.json, split 1400 by store count
-    if(!g.target) g.target=Math.round(TOTAL_GOAL * g.stores / totalStores);
-    g.pct=g.target? (g.act/g.target*100):0; g.rem=Math.max(g.target-g.act,0); return g;
-  }).sort((a,b)=>b.act-a.act);
+  list.forEach(s=>{ let k=s[key]||'Unknown'; if(!groups[k]) groups[k]={name:k,stores:0,act:0}; groups[k].stores++; groups[k].act+=s.count; });
+  let arr=Object.values(groups).map(g=>{ g.pct=g.act/TOTAL_GOAL*100; return g; }).sort((a,b)=>b.act-a.act);
   let q=(document.getElementById(searchId)?.value||'').toLowerCase();
   if(q) arr=arr.filter(g=>g.name.toLowerCase().includes(q));
-  document.getElementById(tbodyId).innerHTML=arr.map(g=>`<tr><td><b>${g.name}</b></td><td>${g.stores}</td><td><span class="badge">${g.act}</span></td><td>${g.target}</td><td><span class="${pctClass(g.pct)}">${g.pct.toFixed(1)}%</span><div class="miniBar"><div class="miniFill" style="width:${Math.min(g.pct,100)}%"></div></div></td><td>${g.rem}</td></tr>`).join('')||'<tr><td colspan="6">No data</td></tr>';
+  document.getElementById(tbodyId).innerHTML=arr.map(g=>`<tr><td><b>${g.name}</b></td><td>${g.stores}</td><td><span class="badge">${g.act}</span></td><td><span class="${pctClass(g.pct)}">${g.pct.toFixed(2)}%</span><div class="miniBar"><div class="miniFill" style="width:${Math.min(g.pct*20,100)}%"></div></div></td></tr>`).join('')||'<tr><td colspan="4">No data</td></tr>';
 }
 function renderAll(){
   let filtered=getFiltered();
@@ -170,9 +170,35 @@ function renderAll(){
   document.getElementById('total').textContent=showTotal;
   document.getElementById('target').textContent=TOTAL_GOAL;
   let pct=showTotal/TOTAL_GOAL*100;
-  document.getElementById('pct').textContent=pct.toFixed(1)+'%';
+  document.getElementById('pct').textContent=pct.toFixed(2)+'%';
   document.getElementById('fill').style.width=Math.min(pct,100)+'%';
   document.getElementById('remain').textContent=TOTAL_GOAL-showTotal;
+
+  // --- ZERO ACTS = 124 CSBF master MINUS active stores ---
+  let activeCodes = new Set(allStores.filter(s=>s.count>0).map(s=>String(s.code).toLowerCase()));
+  let activeNames = new Set(allStores.filter(s=>s.count>0).map(s=>String(s.name).toLowerCase()));
+  let master = (allData && allData.all_stores) ? allData.all_stores : [];
+  let zeroList;
+  let totalZero = 0;
+  if(master.length>0){
+    let allZero = master.map(m=>({name:m.name||m.store||'', code:m.code||'', region:m.region||'Unknown', market:m.market||'Unknown', manager:m.manager||'Unknown', count:0}))
+    .filter(m=> !activeCodes.has(String(m.code).toLowerCase()) && !activeNames.has(String(m.name).toLowerCase()));
+    totalZero = allZero.length;
+    zeroList = allZero.filter(s=>{
+      if(sel.region.size && !sel.region.has(s.region)) return false;
+      if(sel.market.size && !sel.market.has(s.market)) return false;
+      if(sel.manager.size && !sel.manager.has(s.manager)) return false;
+      if(sel.store.size && !sel.store.has(s.name)) return false;
+      return true;
+    });
+  } else {
+    zeroList = filtered.filter(s=>s.count===0);
+    totalZero = zeroList.length;
+  }
+
+  document.getElementById('zeroInline').textContent=zeroList.length;
+  document.getElementById('zeroCountTop').textContent=totalZero;
+  document.getElementById('zeroCount').textContent=zeroList.length;
   document.getElementById('filterNote').textContent=isFiltered()?' (Filtered)':'';
   document.getElementById('cRegion').textContent=sel.region.size?`(${sel.region.size})`:'';
   document.getElementById('cMarket').textContent=sel.market.size?`(${sel.market.size})`:'';
@@ -180,20 +206,20 @@ function renderAll(){
   document.getElementById('cStore').textContent=sel.store.size?`(${sel.store.size})`:'';
   let chips=[]; sel.region.forEach(v=>chips.push(`<span class="chip">Region: ${v}</span>`)); sel.market.forEach(v=>chips.push(`<span class="chip">Market: ${v}</span>`)); sel.manager.forEach(v=>chips.push(`<span class="chip">AM: ${v}</span>`)); sel.store.forEach(v=>chips.push(`<span class="chip">Store: ${v}</span>`));
   document.getElementById('activeFilters').innerHTML=chips.join(' ')||'<span style="color:#94a3b8;font-size:13px">Showing: All Regions • All Markets • All Managers • All Stores</span>';
-  // Region / Market / Manager tables use filtered list so filters affect all tabs
   groupTable(filtered,'region','tblRegion','');
   groupTable(filtered,'market','tblMarket','searchMarket');
   groupTable(filtered,'manager','tblManager','searchManager');
-  // Stores table with % to goal per store
-  let totalStores = allStores.length||1;
-  let storeRows=filtered.sort((a,b)=>b.count-a.count).map((s,i)=>{
-    let t = s.target || Math.round(TOTAL_GOAL/totalStores);
-    let p = t? s.count/t*100:0;
-    return `<tr><td>${i+1}</td><td><b>${s.name}</b><br><small style="color:#94a3b8">${s.code}</small></td><td><small>${s.region}<br>${s.market}<br>${s.manager}</small></td><td><span class="badge">${s.count}</span></td><td>${t}</td><td><span class="${pctClass(p)}">${p.toFixed(1)}%</span><div class="miniBar"><div class="miniFill" style="width:${Math.min(p,100)}%"></div></div></td><td>${Math.max(t-s.count,0)}</td></tr>`;
-  }).join('');
-  document.getElementById('lb').innerHTML=storeRows||'<tr><td colspan="7">No stores match filters</td></tr>';
+  const q=(document.getElementById('search')?.value||'').toLowerCase();
+  let storeList=filtered.filter(s=>!q || JSON.stringify(s).toLowerCase().includes(q));
+  document.getElementById('lb').innerHTML=storeList.sort((a,b)=>b.count-a.count).map((s,i)=>{
+    let p=s.count/TOTAL_GOAL*100;
+    return `<tr><td>${i+1}</td><td><b>${s.name}</b><br><small style="color:#94a3b8">${s.code}</small></td><td><small>${s.region}<br>${s.market}<br>${s.manager}</small></td><td>${s.count===0?`<span class="badgeZero">0</span>`:`<span class="badge">${s.count}</span>`}</td><td><span class="${pctClass(p)}">${p.toFixed(2)}%</span><div class="miniBar"><div class="miniFill" style="width:${Math.min(p*20,100)}%"></div></div></td></tr>`;
+  }).join('')||'<tr><td colspan="5">No stores match filters</td></tr>';
+  const qz=(document.getElementById('searchZero')?.value||'').toLowerCase();
+  let zList=zeroList.filter(s=>!qz || JSON.stringify(s).toLowerCase().includes(qz));
+  document.getElementById('tblZero').innerHTML=zList.map((s,i)=>`<tr><td>${i+1}</td><td><b>${s.name}</b><br><small style="color:#94a3b8">${s.code}</small></td><td>${s.region}</td><td>${s.market}</td><td>${s.manager}</td><td><span class="badgeZero">0</span></td><td>0.00%</td></tr>`).join('')||'<tr><td colspan="7">🎉 No 0-act stores in this filter! All stores have activations.</td></tr>';
 }
-function clearAll(){ sel={region:new Set(),market:new Set(),manager:new Set(),store:new Set()}; document.querySelectorAll('.dropMenu input').forEach(c=>c.checked=false); const s=document.getElementById('search'); if(s) s.value=''; renderAll(); }
+function clearAll(){ sel={region:new Set(),market:new Set(),manager:new Set(),store:new Set()}; document.querySelectorAll('.dropMenu input').forEach(c=>c.checked=false); ['search','searchMarket','searchManager','searchZero'].forEach(id=>{let e=document.getElementById(id); if(e) e.value='';}); renderAll(); }
 load(); setInterval(load,60000);
 </script>
 </body>
