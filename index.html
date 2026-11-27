@@ -41,9 +41,9 @@ async function load(){
  try{
   const r=await fetch('data.json?t='+Date.now());
   const d=await r.json();
-  document.getElementById('total').textContent=d.total ?? d.Total ?? 0;
+  let calcTotal = d.total ?? d.Total ?? d.total_activations ?? d.activations ?? 0; if(!calcTotal && d.plan_totals){ calcTotal = Object.values(d.plan_totals).reduce((a,b)=>a+b,0); } if(!calcTotal && d.PlanTotals){ calcTotal = Object.values(d.PlanTotals).reduce((a,b)=>a+b,0); } document.getElementById('total').textContent=calcTotal;
   document.getElementById('target').textContent=d.target||1400;
-  const pct=((d.total||0)/(d.target||1400)*100);
+  const pct=((calcTotal||0)/(d.target||1400)*100);
   document.getElementById('pct').textContent=pct.toFixed(1)+'%';
   document.getElementById('fill').style.width=Math.min(pct,100)+'%';
   document.getElementById('remain').textContent=(d.target||1400)-(d.total||0);
