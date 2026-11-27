@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Friday - Spacetel Dashboard</title>
+<style>
+body{font-family:Arial,sans-serif;background:#0f172a;color:#fff;margin:0;padding:16px}
+h1{font-size:22px;margin:0} p{color:#94a3b8}
+.card{background:#1e293b;border-radius:16px;padding:16px;margin-top:16px}
+.big{font-size:52px;font-weight:900} .green{color:#22c55e}
+.bar{height:22px;background:#334155;border-radius:99px;overflow:hidden}
+.fill{height:100%;background:linear-gradient(90deg,#22c55e,#a3e635)}
+table{width:100%;border-collapse:collapse} td,th{padding:10px;border-bottom:1px solid #334155;text-align:left;font-size:14px}
+.badge{background:#22c55e;color:#000;padding:4px 8px;border-radius:99px;font-weight:700;font-size:12px}
+input{width:100%;padding:10px;border-radius:10px;border:0;margin-top:10px}
+</style>
+</head>
+<body>
+<h1>🔥 Black Friday - Spacetel Dashboard</h1>
+<p id="updated">Loading...</p>
+
+<div class="card">
+<div>ACTIVATIONS</div>
+<div class="big"><span id="total">-</span> <span style="font-size:20px;color:#94a3b8">/ <span id="target">1400</span></span></div>
+<div class="bar"><div class="fill" id="fill" style="width:0%"></div></div>
+<p><span id="pct">0%</span> to Goal &nbsp;|&nbsp; Remaining: <b id="remain">-</b></p>
+</div>
+
+<div class="card"><h3>Plan Breakdown</h3><div id="plans">Loading...</div></div>
+<div class="card"><h3>Top Devices</h3><div id="devices">Loading...</div></div>
+<div class="card">
+<h3>Store Leaderboard - <span id="storeCount">-</span> Stores</h3>
+<input id="search" placeholder="Search store / code..." onkeyup="filter()">
+<table><thead><tr><th>#</th><th>Store</th><th>Activations</th></tr></thead><tbody id="lb"></tbody></table>
+</div>
+
+<script>
+let allStores=[];
+async function load(){
+ try{
+  const r=await fetch('data.json?t='+Date.now());
+  const d=await r.json();
+  document.getElementById('total').textContent=d.total ?? d.Total ?? 0;
+  document.getElementById('target').textContent=d.target||1400;
+  const pct=((d.total||0)/(d.target||1400)*100);
+  document.getElementById('pct').textContent=pct.toFixed(1)+'%';
+  document.getElementById('fill').style.width=Math.min(pct,100)+'%';
+  document.getElementById('remain').textContent=(d.target||1400)-(d.total||0);
+  document.getElementById('updated').textContent='Last Updated: '+(d.updated||d.last_updated||new Date().toLocaleString());
+  // plans
+  let plans=d.plan_totals||d.plans||d.PlanTotals||{};
+  document.getElementById('plans').innerHTML=Object.entries(plans).map(([k,v])=>`<div style="display:flex;justify-content:space-between;padding:6px 0"><span>${k}</span><b>${v}</b></div>`).join('')||'No data';
+  // devices
+  let devs=d.top_devices||d.devices||[];
+  document.getElementById('devices').innerHTML=devs.map(x=>`<div style="display:flex;justify-content:space-between;padding:6px 0"><span>${x.model||x.name}</span><b>${x.count}</b></div>`).join('')||'No data';
+  // stores - try multiple keys
+  allStores=d.stores||d.leaderboard||d.store_leaderboard||[];
+  if(allStores.length && typeof allStores[0]==='object' && !allStores[0].name && allStores[0].store){
+    allStores=allStores.map(s=>({name:s.store,code:s.code||'',count:s.count||s.total||0}));
+  }
+  document.getElementById('storeCount').textContent=allStores.length;
+  render(allStores);
+ }catch(e){document.getElementById('updated').textContent='Could not load data.json - upload it first';}
+}
+function render(list){
+ document.getElementById('lb').innerHTML=list.sort((a,b)=>b.count-a.count).map((s,i)=>`<tr><td>${i+1}</td><td><b>${s.name||s.store||''}</b><br><small style="color:#94a3b8">${s.code||''}</small></td><td><span class="badge">${s.count||s.total||0}</span></td></tr>`).join('');
+}
+function filter(){
+ const q=document.getElementById('search').value.toLowerCase();
+ render(allStores.filter(s=>JSON.stringify(s).toLowerCase().includes(q)));
+}
+load(); setInterval(load,60000);
+</script>
+</body>
+</html>
