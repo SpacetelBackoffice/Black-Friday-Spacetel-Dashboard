@@ -1,7 +1,8 @@
 {
   "total": 0,
+  "total_activations": 0,
   "target": 1400,
-  "updated": "11/27/2026 07:50 PM",
+  "updated": "11/27/2026 07:59 PM",
   "plan_totals": {
     "Voice Plan": 38,
     "Home Internet": 1,
@@ -51,6 +52,9 @@
       "count": 1
     }
   ],
+  "activation_fee_ctn": 0,
+  "home_internet_ctn": 0,
+  "sales_file": "",
   "stores": [
     {
       "code": "100",
