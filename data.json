@@ -1,9 +1,8 @@
 {
-  "target": 1400,
+  "total": 45,
   "total_activations": 45,
-  "activation_fee_ctn": 44,
-  "home_internet_ctn": 1,
-  "sales_file": "Sales_By_Product_Report_20261127_122630_1444853.xlsx",
+  "target": 1400,
+  "updated": "11/27/2026 08:00 PM",
   "plan_totals": {
     "Voice Plan": 38,
     "Home Internet": 1,
@@ -53,1618 +52,1871 @@
       "count": 1
     }
   ],
+  "activation_fee_ctn": 44,
+  "home_internet_ctn": 1,
+  "sales_file": "Sales_By_Product_Report_20261127_122630_1444853.xlsx",
   "stores": [
     {
-      "store_code": "156",
-      "store_name": "156 - East ValleyPrkwy",
-      "area_manager": "Paulina Arciniega",
-      "region": "South Region",
-      "store_manager": "Paulina Arcinega",
-      "market": "San Diego District",
-      "activations": 5,
-      "voice": 1,
-      "home_internet": 0,
-      "watch": 4,
-      "data": 0
-    },
-    {
-      "store_code": "100",
-      "store_name": "100 - C St",
-      "area_manager": "Ana Karen",
+      "code": "100",
+      "name": "100 - C St",
       "region": "Central Valley Region",
-      "store_manager": "Miguel",
       "market": "East Fresno District",
-      "activations": 3,
-      "voice": 3,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "manager": "Ana Karen",
+      "count": 3
     },
     {
-      "store_code": "366",
-      "store_name": "366 - San Fran Mission",
-      "area_manager": "Gabriel Jorge Marques",
-      "region": "Bay Region",
-      "store_manager": "Pau",
-      "market": "San Francisco District",
-      "activations": 3,
-      "voice": 3,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "104",
-      "store_name": "104 - Merced Wireless",
-      "area_manager": "Mildret Sanchez",
+      "code": "191",
+      "name": "191 - Manchester Mall",
       "region": "Central Valley Region",
-      "store_manager": "Laura",
-      "market": "Merced District",
-      "activations": 2,
-      "voice": 2,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "market": "East Fresno District",
+      "manager": "Ana Karen",
+      "count": 0
     },
     {
-      "store_code": "105",
-      "store_name": "105 - Noble Wireless",
-      "area_manager": "Nayeli Robles",
+      "code": "307",
+      "name": "307 - N. Cedar",
       "region": "Central Valley Region",
-      "store_manager": "Angie Murillo",
-      "market": "Tulare District",
-      "activations": 2,
-      "voice": 2,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "market": "East Fresno District",
+      "manager": "Ana Karen",
+      "count": 0
     },
     {
-      "store_code": "259",
-      "store_name": "259 - Desert Hot Springs",
-      "area_manager": "Abdulhafez Abdulla",
-      "region": "South Region",
-      "store_manager": "Nyima",
-      "market": "Greater LA District",
-      "activations": 2,
-      "voice": 2,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "362",
-      "store_name": "362 - Tuba City",
-      "area_manager": "Brenda Encizo",
-      "region": "South Region",
-      "store_manager": "Kianna Lily Owens",
-      "market": "Navajo District",
-      "activations": 2,
-      "voice": 1,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 1
-    },
-    {
-      "store_code": "422",
-      "store_name": "422 - 43RD Street",
-      "area_manager": "Paulina Arciniega",
-      "region": "South Region",
-      "store_manager": "Susana",
-      "market": "San Diego District",
-      "activations": 2,
-      "voice": 2,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "103",
-      "store_name": "103 - Los Banos Wireless",
-      "area_manager": "Mildret Sanchez",
+      "code": "327",
+      "name": "327 - Tulare St",
       "region": "Central Valley Region",
-      "store_manager": "Gabriela",
-      "market": "Merced District",
-      "activations": 1,
-      "voice": 1,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "market": "East Fresno District",
+      "manager": "Ana Karen",
+      "count": 1
     },
     {
-      "store_code": "117",
-      "store_name": "117 - Sanger",
-      "area_manager": "Ofelda Arteaga",
+      "code": "328",
+      "name": "328 - East Shields",
       "region": "Central Valley Region",
-      "store_manager": "Jonathan Torres",
+      "market": "East Fresno District",
+      "manager": "Ana Karen",
+      "count": 0
+    },
+    {
+      "code": "330",
+      "name": "330 - First St",
+      "region": "Central Valley Region",
+      "market": "East Fresno District",
+      "manager": "Ana Karen",
+      "count": 0
+    },
+    {
+      "code": "340",
+      "name": "340 -  Kerman",
+      "region": "Central Valley Region",
+      "market": "East Fresno District",
+      "manager": "Ana Karen",
+      "count": 0
+    },
+    {
+      "code": "344",
+      "name": "344 - Madera Ave",
+      "region": "Central Valley Region",
+      "market": "East Fresno District",
+      "manager": "Ana Karen",
+      "count": 0
+    },
+    {
+      "code": "332",
+      "name": "332 - Pinedale",
+      "region": "Central Valley Region",
+      "market": "East Fresno District",
+      "manager": "Ana Karen",
+      "count": 0
+    },
+    {
+      "code": "341",
+      "name": "341 - Sierra Vista Mall",
+      "region": "Central Valley Region",
+      "market": "East Fresno District",
+      "manager": "Ana Karen",
+      "count": 1
+    },
+    {
+      "code": "375",
+      "name": "375 - E. Kings Canyon",
+      "region": "Central Valley Region",
+      "market": "East Fresno District",
+      "manager": "Ana Karen",
+      "count": 1
+    },
+    {
+      "code": "381",
+      "name": "381 - Blackstone",
+      "region": "Central Valley Region",
+      "market": "East Fresno District",
+      "manager": "Ana Karen",
+      "count": 1
+    },
+    {
+      "code": "117",
+      "name": "117 - Sanger",
+      "region": "Central Valley Region",
       "market": "Dinuba District",
-      "activations": 1,
-      "voice": 1,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "manager": "Ofelda Arteaga",
+      "count": 1
     },
     {
-      "store_code": "130",
-      "store_name": "130 - Ashlen Wireless",
-      "area_manager": "Khaled Abdullah",
+      "code": "132",
+      "name": "132 - Orosi Wireless",
       "region": "Central Valley Region",
-      "store_manager": "Khalid",
+      "market": "Dinuba District",
+      "manager": "Ofelda Arteaga",
+      "count": 0
+    },
+    {
+      "code": "134",
+      "name": "134 - Orange Cove Wireless",
+      "region": "Central Valley Region",
+      "market": "Dinuba District",
+      "manager": "Ofelda Arteaga",
+      "count": 0
+    },
+    {
+      "code": "251",
+      "name": "251 - Academy",
+      "region": "Central Valley Region",
+      "market": "Dinuba District",
+      "manager": "Ofelda Arteaga",
+      "count": 0
+    },
+    {
+      "code": "335",
+      "name": "335 - Parlier",
+      "region": "Central Valley Region",
+      "market": "Dinuba District",
+      "manager": "Ofelda Arteaga",
+      "count": 0
+    },
+    {
+      "code": "338",
+      "name": "338 - Selma",
+      "region": "Central Valley Region",
+      "market": "Dinuba District",
+      "manager": "Ofelda Arteaga",
+      "count": 0
+    },
+    {
+      "code": "477",
+      "name": "477 - Reedley",
+      "region": "Central Valley Region",
+      "market": "Dinuba District",
+      "manager": "Ofelda Arteaga",
+      "count": 1
+    },
+    {
+      "code": "478",
+      "name": "478 - Dinuba",
+      "region": "Central Valley Region",
+      "market": "Dinuba District",
+      "manager": "Ofelda Arteaga",
+      "count": 0
+    },
+    {
+      "code": "482",
+      "name": "482 - El Monte Way",
+      "region": "Central Valley Region",
+      "market": "Dinuba District",
+      "manager": "Ofelda Arteaga",
+      "count": 0
+    },
+    {
+      "code": "108",
+      "name": "108 - Mooney Wireless",
+      "region": "Central Valley Region",
+      "market": "South Central Valley District",
+      "manager": "Altagarcia Valenzuela",
+      "count": 0
+    },
+    {
+      "code": "125",
+      "name": "125 - Huron Wireless",
+      "region": "Central Valley Region",
+      "market": "South Central Valley District",
+      "manager": "Altagarcia Valenzuela",
+      "count": 0
+    },
+    {
+      "code": "244",
+      "name": "244 - Coalinga",
+      "region": "Central Valley Region",
+      "market": "South Central Valley District",
+      "manager": "Altagarcia Valenzuela",
+      "count": 0
+    },
+    {
+      "code": "246",
+      "name": "246 - Avenal",
+      "region": "Central Valley Region",
+      "market": "South Central Valley District",
+      "manager": "Altagarcia Valenzuela",
+      "count": 1
+    },
+    {
+      "code": "248",
+      "name": "248 -  N. Santa Maria",
+      "region": "Central Valley Region",
+      "market": "South Central Valley District",
+      "manager": "Altagarcia Valenzuela",
+      "count": 1
+    },
+    {
+      "code": "466",
+      "name": "466 - Lacey Blvd",
+      "region": "Central Valley Region",
+      "market": "South Central Valley District",
+      "manager": "Altagarcia Valenzuela",
+      "count": 1
+    },
+    {
+      "code": "467",
+      "name": "467 - Lemoore",
+      "region": "Central Valley Region",
+      "market": "South Central Valley District",
+      "manager": "Altagarcia Valenzuela",
+      "count": 0
+    },
+    {
+      "code": "470",
+      "name": "470 - Hanford",
+      "region": "Central Valley Region",
+      "market": "South Central Valley District",
+      "manager": "Altagarcia Valenzuela",
+      "count": 0
+    },
+    {
+      "code": "479",
+      "name": "479 - Cross Ave",
+      "region": "Central Valley Region",
+      "market": "South Central Valley District",
+      "manager": "Altagarcia Valenzuela",
+      "count": 0
+    },
+    {
+      "code": "481",
+      "name": "481 - Inyo Ave",
+      "region": "Central Valley Region",
+      "market": "South Central Valley District",
+      "manager": "Altagarcia Valenzuela",
+      "count": 0
+    },
+    {
+      "code": "122",
+      "name": "122 - West Shaw Wireless",
+      "region": "Central Valley Region",
+      "market": "West Fresno District",
+      "manager": "Paola Marquez",
+      "count": 0
+    },
+    {
+      "code": "123",
+      "name": "123 - Mendota Wireless",
+      "region": "Central Valley Region",
+      "market": "West Fresno District",
+      "manager": "Paola Marquez",
+      "count": 0
+    },
+    {
+      "code": "129",
+      "name": "129 - Clinton Wireless",
+      "region": "Central Valley Region",
+      "market": "West Fresno District",
+      "manager": "Paola Marquez",
+      "count": 0
+    },
+    {
+      "code": "324",
+      "name": "324 - Shields",
+      "region": "Central Valley Region",
+      "market": "West Fresno District",
+      "manager": "Paola Marquez",
+      "count": 0
+    },
+    {
+      "code": "325",
+      "name": "325 - Firebaugh",
+      "region": "Central Valley Region",
+      "market": "West Fresno District",
+      "manager": "Paola Marquez",
+      "count": 1
+    },
+    {
+      "code": "480",
+      "name": "480 - Ventura Ave",
+      "region": "Central Valley Region",
+      "market": "West Fresno District",
+      "manager": "Paola Marquez",
+      "count": 0
+    },
+    {
+      "code": "333",
+      "name": "333 - East Shaw",
+      "region": "Central Valley Region",
+      "market": "West Fresno District",
+      "manager": "Paola Marquez",
+      "count": 0
+    },
+    {
+      "code": "339",
+      "name": "339 - West Ashlan",
+      "region": "Central Valley Region",
+      "market": "West Fresno District",
+      "manager": "Paola Marquez",
+      "count": 0
+    },
+    {
+      "code": "240",
+      "name": "240 - Golden state",
+      "region": "Central Valley Region",
+      "market": "Golden State District",
+      "manager": "Jocelyn Mancera",
+      "count": 0
+    },
+    {
+      "code": "107",
+      "name": "107 - Turlock Wireless",
+      "region": "Central Valley Region",
+      "market": "Golden State District",
+      "manager": "Jocelyn Mancera",
+      "count": 0
+    },
+    {
+      "code": "184",
+      "name": "184 - Modesto",
+      "region": "Central Valley Region",
+      "market": "Golden State District",
+      "manager": "Jocelyn Mancera",
+      "count": 1
+    },
+    {
+      "code": "302",
+      "name": "302 - McHenry",
+      "region": "Central Valley Region",
+      "market": "Golden State District",
+      "manager": "Jocelyn Mancera",
+      "count": 0
+    },
+    {
+      "code": "243",
+      "name": "243 - Patterson",
+      "region": "Central Valley Region",
+      "market": "Golden State District",
+      "manager": "Jocelyn Mancera",
+      "count": 0
+    },
+    {
+      "code": "351",
+      "name": "351 - Manteca",
+      "region": "Central Valley Region",
+      "market": "Golden State District",
+      "manager": "Jocelyn Mancera",
+      "count": 0
+    },
+    {
+      "code": "154",
+      "name": "154 - Winton Store",
+      "region": "Central Valley Region",
+      "market": "Merced District",
+      "manager": "Mildret Sanchez",
+      "count": 0
+    },
+    {
+      "code": "102",
+      "name": "102 - Global Wireless",
+      "region": "Central Valley Region",
+      "market": "Merced District",
+      "manager": "Mildret Sanchez",
+      "count": 0
+    },
+    {
+      "code": "103",
+      "name": "103 - Los Banos Wireless",
+      "region": "Central Valley Region",
+      "market": "Merced District",
+      "manager": "Mildret Sanchez",
+      "count": 1
+    },
+    {
+      "code": "104",
+      "name": "104 - Merced Wireless",
+      "region": "Central Valley Region",
+      "market": "Merced District",
+      "manager": "Mildret Sanchez",
+      "count": 2
+    },
+    {
+      "code": "238",
+      "name": "238 - Atwater",
+      "region": "Central Valley Region",
+      "market": "Merced District",
+      "manager": "Mildret Sanchez",
+      "count": 0
+    },
+    {
+      "code": "272",
+      "name": "272 - Livingstone",
+      "region": "Central Valley Region",
+      "market": "Merced District",
+      "manager": "Mildret Sanchez",
+      "count": 0
+    },
+    {
+      "code": "245",
+      "name": "245 - Delhi",
+      "region": "Central Valley Region",
+      "market": "Merced District",
+      "manager": "Mildret Sanchez",
+      "count": 0
+    },
+    {
+      "code": "239",
+      "name": "239 - Bear Creek",
+      "region": "Central Valley Region",
+      "market": "Merced District",
+      "manager": "Mildret Sanchez",
+      "count": 0
+    },
+    {
+      "code": "105",
+      "name": "105 - Noble Wireless",
+      "region": "Central Valley Region",
+      "market": "Tulare District",
+      "manager": "Nayeli Robles",
+      "count": 2
+    },
+    {
+      "code": "106",
+      "name": "106 - Tulare Wireless",
+      "region": "Central Valley Region",
+      "market": "Tulare District",
+      "manager": "Nayeli Robles",
+      "count": 0
+    },
+    {
+      "code": "172",
+      "name": "172 - Woodlake",
+      "region": "Central Valley Region",
+      "market": "Tulare District",
+      "manager": "Nayeli Robles",
+      "count": 0
+    },
+    {
+      "code": "306",
+      "name": "306 - Bakersfield",
+      "region": "Central Valley Region",
+      "market": "Tulare District",
+      "manager": "Nayeli Robles",
+      "count": 0
+    },
+    {
+      "code": "468",
+      "name": "468 - Porterville Plaza",
+      "region": "Central Valley Region",
+      "market": "Tulare District",
+      "manager": "Nayeli Robles",
+      "count": 1
+    },
+    {
+      "code": "469",
+      "name": "469 - Porterville Cross Roads",
+      "region": "Central Valley Region",
+      "market": "Tulare District",
+      "manager": "Nayeli Robles",
+      "count": 0
+    },
+    {
+      "code": "130",
+      "name": "130 - Ashlen Wireless",
+      "region": "Central Valley Region",
       "market": "Lindsay District",
-      "activations": 1,
-      "voice": 1,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "manager": "Khaled Abdullah",
+      "count": 1
     },
     {
-      "store_code": "148",
-      "store_name": "148 - Calexico",
-      "area_manager": "Paulina Arciniega",
-      "region": "South Region",
-      "store_manager": "Anniei",
-      "market": "San Diego District",
-      "activations": 1,
-      "voice": 1,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "157",
-      "store_name": "157 - El Centro Store",
-      "area_manager": "Paulina Arciniega",
-      "region": "South Region",
-      "store_manager": "Luis",
-      "market": "San Diego District",
-      "activations": 1,
-      "voice": 1,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "181",
-      "store_name": "181 - Perris",
-      "area_manager": "Abdulhafez Abdulla",
-      "region": "South Region",
-      "store_manager": "Amy",
-      "market": "Greater LA District",
-      "activations": 1,
-      "voice": 1,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "184",
-      "store_name": "184 - Modesto",
-      "area_manager": "Jocelyn Mancera",
+      "code": "137",
+      "name": "137 - Earlimart Wireless",
       "region": "Central Valley Region",
-      "store_manager": "Liliana",
-      "market": "Golden State District",
-      "activations": 1,
-      "voice": 1,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "246",
-      "store_name": "246 - Avenal",
-      "area_manager": "Altagarcia Valenzuela",
-      "region": "Central Valley Region",
-      "store_manager": "Guadalupe",
-      "market": "South Central Valley District",
-      "activations": 1,
-      "voice": 1,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "248",
-      "store_name": "248 -  N. Santa Maria",
-      "area_manager": "Altagarcia Valenzuela",
-      "region": "Central Valley Region",
-      "store_manager": "Mayra Avila",
-      "market": "South Central Valley District",
-      "activations": 1,
-      "voice": 1,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "325",
-      "store_name": "325 - Firebaugh",
-      "area_manager": "Paola Marquez",
-      "region": "Central Valley Region",
-      "store_manager": "0",
-      "market": "West Fresno District",
-      "activations": 1,
-      "voice": 1,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "327",
-      "store_name": "327 - Tulare St",
-      "area_manager": "Ana Karen",
-      "region": "Central Valley Region",
-      "store_manager": "Jessica",
-      "market": "East Fresno District",
-      "activations": 1,
-      "voice": 1,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "334",
-      "store_name": "334 - Salinas",
-      "area_manager": "Amir Bello",
-      "region": "Bay Region",
-      "store_manager": "Brenda Mosqueda",
-      "market": "Northern Salinas District",
-      "activations": 1,
-      "voice": 0,
-      "home_internet": 1,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "341",
-      "store_name": "341 - Sierra Vista Mall",
-      "area_manager": "Ana Karen",
-      "region": "Central Valley Region",
-      "store_manager": "Aldo",
-      "market": "East Fresno District",
-      "activations": 1,
-      "voice": 1,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "357",
-      "store_name": "357 - Winslow",
-      "area_manager": "Brenda Encizo",
-      "region": "South Region",
-      "store_manager": "Cierra",
-      "market": "Navajo District",
-      "activations": 1,
-      "voice": 1,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "375",
-      "store_name": "375 - E. Kings Canyon",
-      "area_manager": "Ana Karen",
-      "region": "Central Valley Region",
-      "store_manager": "Kenya Samaniega",
-      "market": "East Fresno District",
-      "activations": 1,
-      "voice": 1,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "381",
-      "store_name": "381 - Blackstone",
-      "area_manager": "Ana Karen",
-      "region": "Central Valley Region",
-      "store_manager": "No manager",
-      "market": "East Fresno District",
-      "activations": 1,
-      "voice": 1,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "383",
-      "store_name": "383 - Daly City",
-      "area_manager": "Gabriel Jorge Marques",
-      "region": "Bay Region",
-      "store_manager": "Ahmed",
-      "market": "San Francisco District",
-      "activations": 1,
-      "voice": 1,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "401",
-      "store_name": "401 - Lakeport",
-      "area_manager": "Muaamar Alagi",
-      "region": "Bay Region",
-      "store_manager": "No manager",
-      "market": "Northern CA District",
-      "activations": 1,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 1
-    },
-    {
-      "store_code": "421",
-      "store_name": "421 - Cherokee University",
-      "area_manager": "Paulina Arciniega",
-      "region": "South Region",
-      "store_manager": "nan",
-      "market": "San Diego District",
-      "activations": 1,
-      "voice": 1,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "462",
-      "store_name": "462 - Sunnyvale",
-      "area_manager": "Andrea I Elias",
-      "region": "Bay Region",
-      "store_manager": "Ruby",
-      "market": "San Jose District",
-      "activations": 1,
-      "voice": 1,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "464",
-      "store_name": "464 - Lakeshore Dr.",
-      "area_manager": "Muaamar Alagi",
-      "region": "Bay Region",
-      "store_manager": "Arely Gomez Cuevas",
-      "market": "Northern CA District",
-      "activations": 1,
-      "voice": 1,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "466",
-      "store_name": "466 - Lacey Blvd",
-      "area_manager": "Altagarcia Valenzuela",
-      "region": "Central Valley Region",
-      "store_manager": "EDUARDO SUAREZ",
-      "market": "South Central Valley District",
-      "activations": 1,
-      "voice": 1,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "468",
-      "store_name": "468 - Porterville Plaza",
-      "area_manager": "Nayeli Robles",
-      "region": "Central Valley Region",
-      "store_manager": "Katie Ruiz",
-      "market": "Tulare District",
-      "activations": 1,
-      "voice": 1,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "477",
-      "store_name": "477 - Reedley",
-      "area_manager": "Ofelda Arteaga",
-      "region": "Central Valley Region",
-      "store_manager": "No Manager",
-      "market": "Dinuba District",
-      "activations": 1,
-      "voice": 1,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "102",
-      "store_name": "102 - Global Wireless",
-      "area_manager": "Mildret Sanchez",
-      "region": "Central Valley Region",
-      "store_manager": "Elsi Castellanos",
-      "market": "Merced District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "106",
-      "store_name": "106 - Tulare Wireless",
-      "area_manager": "Nayeli Robles",
-      "region": "Central Valley Region",
-      "store_manager": "Maria Marquez",
-      "market": "Tulare District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "107",
-      "store_name": "107 - Turlock Wireless",
-      "area_manager": "Jocelyn Mancera",
-      "region": "Central Valley Region",
-      "store_manager": "Jocy",
-      "market": "Golden State District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "108",
-      "store_name": "108 - Mooney Wireless",
-      "area_manager": "Altagarcia Valenzuela",
-      "region": "Central Valley Region",
-      "store_manager": "Altagracia",
-      "market": "South Central Valley District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "122",
-      "store_name": "122 - West Shaw Wireless",
-      "area_manager": "Paola Marquez",
-      "region": "Central Valley Region",
-      "store_manager": "Mohamed Alshaibah",
-      "market": "West Fresno District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "123",
-      "store_name": "123 - Mendota Wireless",
-      "area_manager": "Paola Marquez",
-      "region": "Central Valley Region",
-      "store_manager": "Angel",
-      "market": "West Fresno District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "125",
-      "store_name": "125 - Huron Wireless",
-      "area_manager": "Altagarcia Valenzuela",
-      "region": "Central Valley Region",
-      "store_manager": "Guadalupe",
-      "market": "South Central Valley District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "129",
-      "store_name": "129 - Clinton Wireless",
-      "area_manager": "Paola Marquez",
-      "region": "Central Valley Region",
-      "store_manager": "No manager",
-      "market": "West Fresno District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "132",
-      "store_name": "132 - Orosi Wireless",
-      "area_manager": "Ofelda Arteaga",
-      "region": "Central Valley Region",
-      "store_manager": "Selena",
-      "market": "Dinuba District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "134",
-      "store_name": "134 - Orange Cove Wireless",
-      "area_manager": "Ofelda Arteaga",
-      "region": "Central Valley Region",
-      "store_manager": "No Manager",
-      "market": "Dinuba District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "136",
-      "store_name": "136 - King City Wireless",
-      "area_manager": "Abrianna Rodriguez",
-      "region": "Bay Region",
-      "store_manager": "Anthony Monroy",
-      "market": "Salinas District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "137",
-      "store_name": "137 - Earlimart Wireless",
-      "area_manager": "Khaled Abdullah",
-      "region": "Central Valley Region",
-      "store_manager": "Bianca Figueira",
       "market": "Lindsay District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "manager": "Khaled Abdullah",
+      "count": 0
     },
     {
-      "store_code": "138",
-      "store_name": "138 - Blythe",
-      "area_manager": "Abdulhafez Abdulla",
+      "code": "326",
+      "name": "326 - Chestnut Ave",
+      "region": "Central Valley Region",
+      "market": "Lindsay District",
+      "manager": "Khaled Abdullah",
+      "count": 0
+    },
+    {
+      "code": "402",
+      "name": "402 - CA 65 Lindsay",
+      "region": "Central Valley Region",
+      "market": "Lindsay District",
+      "manager": "Khaled Abdullah",
+      "count": 0
+    },
+    {
+      "code": "173",
+      "name": "173 - Beaumont",
       "region": "South Region",
-      "store_manager": "Belen",
       "market": "Greater LA District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "manager": "Abdulhafez Abdulla",
+      "count": 0
     },
     {
-      "store_code": "141",
-      "store_name": "141 - Mecca",
-      "area_manager": "Abdulhafez Abdulla",
+      "code": "179",
+      "name": "179 - Hemet",
       "region": "South Region",
-      "store_manager": "Anna",
       "market": "Greater LA District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "manager": "Abdulhafez Abdulla",
+      "count": 0
     },
     {
-      "store_code": "142",
-      "store_name": "142 - New Lemon Grove",
-      "area_manager": "Paulina Arciniega",
+      "code": "181",
+      "name": "181 - Perris",
       "region": "South Region",
-      "store_manager": "Rodrigo",
-      "market": "San Diego District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "146",
-      "store_name": "146 - N Santa Fe",
-      "area_manager": "Paulina Arciniega",
-      "region": "South Region",
-      "store_manager": "Jacqueline",
-      "market": "San Diego District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "150",
-      "store_name": "150 - 54TH",
-      "area_manager": "Paulina Arciniega",
-      "region": "South Region",
-      "store_manager": "NoManager",
-      "market": "San Diego District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "151",
-      "store_name": "151 - El Cajon",
-      "area_manager": "Paulina Arciniega",
-      "region": "South Region",
-      "store_manager": "Aron",
-      "market": "San Diego District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "152",
-      "store_name": "152 - San Marcos",
-      "area_manager": "Paulina Arciniega",
-      "region": "South Region",
-      "store_manager": "NoManager",
-      "market": "San Diego District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "154",
-      "store_name": "154 - Winton Store",
-      "area_manager": "Mildret Sanchez",
-      "region": "Central Valley Region",
-      "store_manager": "No manager",
-      "market": "Merced District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "159",
-      "store_name": "159 - Highland",
-      "area_manager": "Paulina Arciniega",
-      "region": "South Region",
-      "store_manager": "NoManager",
-      "market": "San Diego District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "162",
-      "store_name": "162 - Mira Mesa",
-      "area_manager": "Paulina Arciniega",
-      "region": "South Region",
-      "store_manager": "Christian",
-      "market": "San Diego District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "172",
-      "store_name": "172 - Woodlake",
-      "area_manager": "Nayeli Robles",
-      "region": "Central Valley Region",
-      "store_manager": "Kim Urive",
-      "market": "Tulare District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "173",
-      "store_name": "173 - Beaumont",
-      "area_manager": "Abdulhafez Abdulla",
-      "region": "South Region",
-      "store_manager": "Hannah",
       "market": "Greater LA District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "manager": "Abdulhafez Abdulla",
+      "count": 1
     },
     {
-      "store_code": "179",
-      "store_name": "179 - Hemet",
-      "area_manager": "Abdulhafez Abdulla",
+      "code": "259",
+      "name": "259 - Desert Hot Springs",
       "region": "South Region",
-      "store_manager": "Hilary",
       "market": "Greater LA District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "manager": "Abdulhafez Abdulla",
+      "count": 2
     },
     {
-      "store_code": "188",
-      "store_name": "188 - Indio",
-      "area_manager": "Abdulhafez Abdulla",
+      "code": "283",
+      "name": "283 - San Jacinto",
       "region": "South Region",
-      "store_manager": "Andres",
       "market": "Greater LA District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "manager": "Abdulhafez Abdulla",
+      "count": 0
     },
     {
-      "store_code": "191",
-      "store_name": "191 - Manchester Mall",
-      "area_manager": "Ana Karen",
-      "region": "Central Valley Region",
-      "store_manager": "No manager",
-      "market": "East Fresno District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "238",
-      "store_name": "238 - Atwater",
-      "area_manager": "Mildret Sanchez",
-      "region": "Central Valley Region",
-      "store_manager": "Lydia valencia",
-      "market": "Merced District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "239",
-      "store_name": "239 - Bear Creek",
-      "area_manager": "Mildret Sanchez",
-      "region": "Central Valley Region",
-      "store_manager": "NoManager",
-      "market": "Merced District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "240",
-      "store_name": "240 - Golden state",
-      "area_manager": "Jocelyn Mancera",
-      "region": "Central Valley Region",
-      "store_manager": "Jocy",
-      "market": "Golden State District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "243",
-      "store_name": "243 - Patterson",
-      "area_manager": "Jocelyn Mancera",
-      "region": "Central Valley Region",
-      "store_manager": "Gissell",
-      "market": "Golden State District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "244",
-      "store_name": "244 - Coalinga",
-      "area_manager": "Altagarcia Valenzuela",
-      "region": "Central Valley Region",
-      "store_manager": "NoManager",
-      "market": "South Central Valley District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "245",
-      "store_name": "245 - Delhi",
-      "area_manager": "Mildret Sanchez",
-      "region": "Central Valley Region",
-      "store_manager": "NoManager",
-      "market": "Merced District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "251",
-      "store_name": "251 - Academy",
-      "area_manager": "Ofelda Arteaga",
-      "region": "Central Valley Region",
-      "store_manager": "Grisel",
-      "market": "Dinuba District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "252",
-      "store_name": "252 - Independence",
-      "area_manager": "Dalia Ortega Hernandez",
+      "code": "138",
+      "name": "138 - Blythe",
       "region": "South Region",
-      "store_manager": "Nadeem",
+      "market": "Greater LA District",
+      "manager": "Abdulhafez Abdulla",
+      "count": 0
+    },
+    {
+      "code": "141",
+      "name": "141 - Mecca",
+      "region": "South Region",
+      "market": "Greater LA District",
+      "manager": "Abdulhafez Abdulla",
+      "count": 0
+    },
+    {
+      "code": "188",
+      "name": "188 - Indio",
+      "region": "South Region",
+      "market": "Greater LA District",
+      "manager": "Abdulhafez Abdulla",
+      "count": 0
+    },
+    {
+      "code": "357",
+      "name": "357 - Winslow",
+      "region": "South Region",
+      "market": "Navajo District",
+      "manager": "Brenda Encizo",
+      "count": 1
+    },
+    {
+      "code": "362",
+      "name": "362 - Tuba City",
+      "region": "South Region",
+      "market": "Navajo District",
+      "manager": "Brenda Encizo",
+      "count": 2
+    },
+    {
+      "code": "461",
+      "name": "461 - Holbrook",
+      "region": "South Region",
+      "market": "Navajo District",
+      "manager": "Brenda Encizo",
+      "count": 0
+    },
+    {
+      "code": "465",
+      "name": "465 - Kayenta",
+      "region": "South Region",
+      "market": "Navajo District",
+      "manager": "Brenda Encizo",
+      "count": 0
+    },
+    {
+      "code": "142",
+      "name": "142 - New Lemon Grove",
+      "region": "South Region",
+      "market": "San Diego District",
+      "manager": "Paulina Arciniega",
+      "count": 0
+    },
+    {
+      "code": "146",
+      "name": "146 - N Santa Fe",
+      "region": "South Region",
+      "market": "San Diego District",
+      "manager": "Paulina Arciniega",
+      "count": 0
+    },
+    {
+      "code": "148",
+      "name": "148 - Calexico",
+      "region": "South Region",
+      "market": "San Diego District",
+      "manager": "Paulina Arciniega",
+      "count": 1
+    },
+    {
+      "code": "150",
+      "name": "150 - 54TH",
+      "region": "South Region",
+      "market": "San Diego District",
+      "manager": "Paulina Arciniega",
+      "count": 0
+    },
+    {
+      "code": "151",
+      "name": "151 - El Cajon",
+      "region": "South Region",
+      "market": "San Diego District",
+      "manager": "Paulina Arciniega",
+      "count": 0
+    },
+    {
+      "code": "152",
+      "name": "152 - San Marcos",
+      "region": "South Region",
+      "market": "San Diego District",
+      "manager": "Paulina Arciniega",
+      "count": 0
+    },
+    {
+      "code": "156",
+      "name": "156 - East ValleyPrkwy",
+      "region": "South Region",
+      "market": "San Diego District",
+      "manager": "Paulina Arciniega",
+      "count": 5
+    },
+    {
+      "code": "157",
+      "name": "157 - El Centro Store",
+      "region": "South Region",
+      "market": "San Diego District",
+      "manager": "Paulina Arciniega",
+      "count": 1
+    },
+    {
+      "code": "159",
+      "name": "159 - Highland",
+      "region": "South Region",
+      "market": "San Diego District",
+      "manager": "Paulina Arciniega",
+      "count": 0
+    },
+    {
+      "code": "162",
+      "name": "162 - Mira Mesa",
+      "region": "South Region",
+      "market": "San Diego District",
+      "manager": "Paulina Arciniega",
+      "count": 0
+    },
+    {
+      "code": "421",
+      "name": "421 - Cherokee University",
+      "region": "South Region",
+      "market": "San Diego District",
+      "manager": "Paulina Arciniega",
+      "count": 1
+    },
+    {
+      "code": "422",
+      "name": "422 - 43RD Street",
+      "region": "South Region",
+      "market": "San Diego District",
+      "manager": "Paulina Arciniega",
+      "count": 2
+    },
+    {
+      "code": "252",
+      "name": "252 - Independence",
+      "region": "South Region",
       "market": "North Pacific District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "manager": "Dalia Ortega Hernandez",
+      "count": 0
     },
     {
-      "store_code": "260",
-      "store_name": "260 - San Pablo",
-      "area_manager": "Maria Rodriguez",
+      "code": "286",
+      "name": "286 - Woodburn",
+      "region": "South Region",
+      "market": "North Pacific District",
+      "manager": "Dalia Ortega Hernandez",
+      "count": 0
+    },
+    {
+      "code": "287",
+      "name": "287 - Mount Hood",
+      "region": "South Region",
+      "market": "North Pacific District",
+      "manager": "Dalia Ortega Hernandez",
+      "count": 0
+    },
+    {
+      "code": "273",
+      "name": "273 - Ukiah",
       "region": "Bay Region",
-      "store_manager": "Bakeel Alnaseem",
-      "market": "East Bay District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "market": "Northern CA District",
+      "manager": "Muaamar Alagi",
+      "count": 0
     },
     {
-      "store_code": "272",
-      "store_name": "272 - Livingstone",
-      "area_manager": "Mildret Sanchez",
+      "code": "346",
+      "name": "346 - Petaluma",
+      "region": "Bay Region",
+      "market": "Northern CA District",
+      "manager": "Muaamar Alagi",
+      "count": 0
+    },
+    {
+      "code": "347",
+      "name": "347 - Santa Rosa",
+      "region": "Bay Region",
+      "market": "Northern CA District",
+      "manager": "Muaamar Alagi",
+      "count": 0
+    },
+    {
+      "code": "401",
+      "name": "401 - Lakeport",
+      "region": "Bay Region",
+      "market": "Northern CA District",
+      "manager": "Muaamar Alagi",
+      "count": 1
+    },
+    {
+      "code": "420",
+      "name": "420 - San Rafael",
+      "region": "Bay Region",
+      "market": "Northern CA District",
+      "manager": "Muaamar Alagi",
+      "count": 0
+    },
+    {
+      "code": "459",
+      "name": "459 - Fairfield St_Eureka",
+      "region": "Bay Region",
+      "market": "Northern CA District",
+      "manager": "Muaamar Alagi",
+      "count": 0
+    },
+    {
+      "code": "464",
+      "name": "464 - Lakeshore Dr.",
+      "region": "Bay Region",
+      "market": "Northern CA District",
+      "manager": "Muaamar Alagi",
+      "count": 1
+    },
+    {
+      "code": "475",
+      "name": "475 - Rohnert Park",
+      "region": "Bay Region",
+      "market": "Northern CA District",
+      "manager": "Muaamar Alagi",
+      "count": 0
+    },
+    {
+      "code": "334",
+      "name": "334 - Salinas",
+      "region": "Bay Region",
+      "market": "Northern Salinas District",
+      "manager": "Amir Bello",
+      "count": 1
+    },
+    {
+      "code": "336",
+      "name": "336 - Williams Rd",
+      "region": "Bay Region",
+      "market": "Northern Salinas District",
+      "manager": "Amir Bello",
+      "count": 0
+    },
+    {
+      "code": "337",
+      "name": "337 - Davis Rd",
+      "region": "Bay Region",
+      "market": "Northern Salinas District",
+      "manager": "Amir Bello",
+      "count": 0
+    },
+    {
+      "code": "343",
+      "name": "343 - Boronda Rd",
+      "region": "Bay Region",
+      "market": "Northern Salinas District",
+      "manager": "Amir Bello",
+      "count": 0
+    },
+    {
+      "code": "136",
+      "name": "136 - King City Wireless",
+      "region": "Bay Region",
+      "market": "Salinas District",
+      "manager": "Abrianna Rodriguez",
+      "count": 0
+    },
+    {
+      "code": "331",
+      "name": "331 - Gonzales",
+      "region": "Bay Region",
+      "market": "Salinas District",
+      "manager": "Abrianna Rodriguez",
+      "count": 0
+    },
+    {
+      "code": "342",
+      "name": "342 - Greenfield",
+      "region": "Bay Region",
+      "market": "Salinas District",
+      "manager": "Abrianna Rodriguez",
+      "count": 0
+    },
+    {
+      "code": "260",
+      "name": "260 - San Pablo",
+      "region": "Bay Region",
+      "market": "East Bay District",
+      "manager": "Maria Rodriguez",
+      "count": 0
+    },
+    {
+      "code": "284",
+      "name": "284 - East San Leandro",
+      "region": "Bay Region",
+      "market": "East Bay District",
+      "manager": "Maria Rodriguez",
+      "count": 0
+    },
+    {
+      "code": "369",
+      "name": "369 - Bedford Plaza",
+      "region": "Bay Region",
+      "market": "East Bay District",
+      "manager": "Maria Rodriguez",
+      "count": 0
+    },
+    {
+      "code": "435",
+      "name": "435 - Parkway",
+      "region": "Bay Region",
+      "market": "East Bay District",
+      "manager": "Maria Rodriguez",
+      "count": 0
+    },
+    {
+      "code": "474",
+      "name": "474 - Internation Blvd",
+      "region": "Bay Region",
+      "market": "East Bay District",
+      "manager": "Maria Rodriguez",
+      "count": 0
+    },
+    {
+      "code": "277",
+      "name": "277 - San Mateo",
+      "region": "Bay Region",
+      "market": "San Francisco District",
+      "manager": "Gabriel Jorge Marques",
+      "count": 0
+    },
+    {
+      "code": "366",
+      "name": "366 - San Fran Mission",
+      "region": "Bay Region",
+      "market": "San Francisco District",
+      "manager": "Gabriel Jorge Marques",
+      "count": 3
+    },
+    {
+      "code": "383",
+      "name": "383 - Daly City",
+      "region": "Bay Region",
+      "market": "San Francisco District",
+      "manager": "Gabriel Jorge Marques",
+      "count": 1
+    },
+    {
+      "code": "395",
+      "name": "395 - 4489 Mission",
+      "region": "Bay Region",
+      "market": "San Francisco District",
+      "manager": "Gabriel Jorge Marques",
+      "count": 0
+    },
+    {
+      "code": "396",
+      "name": "396 - San Bruno",
+      "region": "Bay Region",
+      "market": "San Francisco District",
+      "manager": "Gabriel Jorge Marques",
+      "count": 0
+    },
+    {
+      "code": "457",
+      "name": "457 - South San Francisco",
+      "region": "Bay Region",
+      "market": "San Francisco District",
+      "manager": "Gabriel Jorge Marques",
+      "count": 0
+    },
+    {
+      "code": "454",
+      "name": "454 - Mission Street San Francisco",
+      "region": "Bay Region",
+      "market": "San Francisco District",
+      "manager": "Gabriel Jorge Marques",
+      "count": 0
+    },
+    {
+      "code": "473",
+      "name": "473 - Geneva Ave",
+      "region": "Bay Region",
+      "market": "San Francisco District",
+      "manager": "Gabriel Jorge Marques",
+      "count": 0
+    },
+    {
+      "code": "275",
+      "name": "275 - San Jose",
+      "region": "Bay Region",
+      "market": "San Jose District",
+      "manager": "Andrea I Elias",
+      "count": 0
+    },
+    {
+      "code": "297",
+      "name": "297 - Monterey Rd",
+      "region": "Bay Region",
+      "market": "San Jose District",
+      "manager": "Andrea I Elias",
+      "count": 0
+    },
+    {
+      "code": "317",
+      "name": "317 - East Palo Alto",
+      "region": "Bay Region",
+      "market": "San Jose District",
+      "manager": "Andrea I Elias",
+      "count": 0
+    },
+    {
+      "code": "455",
+      "name": "455 - Willow St",
+      "region": "Bay Region",
+      "market": "San Jose District",
+      "manager": "Andrea I Elias",
+      "count": 0
+    },
+    {
+      "code": "463",
+      "name": "463 - La Plaza Market",
+      "region": "Bay Region",
+      "market": "San Jose District",
+      "manager": "Andrea I Elias",
+      "count": 0
+    },
+    {
+      "code": "462",
+      "name": "462 - Sunnyvale",
+      "region": "Bay Region",
+      "market": "San Jose District",
+      "manager": "Andrea I Elias",
+      "count": 1
+    }
+  ],
+  "all_stores": [
+    {
+      "code": "100",
+      "name": "100 - C St",
       "region": "Central Valley Region",
-      "store_manager": "Mohammed Alhoussiny",
+      "market": "East Fresno District",
+      "manager": "Ana Karen"
+    },
+    {
+      "code": "191",
+      "name": "191 - Manchester Mall",
+      "region": "Central Valley Region",
+      "market": "East Fresno District",
+      "manager": "Ana Karen"
+    },
+    {
+      "code": "307",
+      "name": "307 - N. Cedar",
+      "region": "Central Valley Region",
+      "market": "East Fresno District",
+      "manager": "Ana Karen"
+    },
+    {
+      "code": "327",
+      "name": "327 - Tulare St",
+      "region": "Central Valley Region",
+      "market": "East Fresno District",
+      "manager": "Ana Karen"
+    },
+    {
+      "code": "328",
+      "name": "328 - East Shields",
+      "region": "Central Valley Region",
+      "market": "East Fresno District",
+      "manager": "Ana Karen"
+    },
+    {
+      "code": "330",
+      "name": "330 - First St",
+      "region": "Central Valley Region",
+      "market": "East Fresno District",
+      "manager": "Ana Karen"
+    },
+    {
+      "code": "340",
+      "name": "340 -  Kerman",
+      "region": "Central Valley Region",
+      "market": "East Fresno District",
+      "manager": "Ana Karen"
+    },
+    {
+      "code": "344",
+      "name": "344 - Madera Ave",
+      "region": "Central Valley Region",
+      "market": "East Fresno District",
+      "manager": "Ana Karen"
+    },
+    {
+      "code": "332",
+      "name": "332 - Pinedale",
+      "region": "Central Valley Region",
+      "market": "East Fresno District",
+      "manager": "Ana Karen"
+    },
+    {
+      "code": "341",
+      "name": "341 - Sierra Vista Mall",
+      "region": "Central Valley Region",
+      "market": "East Fresno District",
+      "manager": "Ana Karen"
+    },
+    {
+      "code": "375",
+      "name": "375 - E. Kings Canyon",
+      "region": "Central Valley Region",
+      "market": "East Fresno District",
+      "manager": "Ana Karen"
+    },
+    {
+      "code": "381",
+      "name": "381 - Blackstone",
+      "region": "Central Valley Region",
+      "market": "East Fresno District",
+      "manager": "Ana Karen"
+    },
+    {
+      "code": "117",
+      "name": "117 - Sanger",
+      "region": "Central Valley Region",
+      "market": "Dinuba District",
+      "manager": "Ofelda Arteaga"
+    },
+    {
+      "code": "132",
+      "name": "132 - Orosi Wireless",
+      "region": "Central Valley Region",
+      "market": "Dinuba District",
+      "manager": "Ofelda Arteaga"
+    },
+    {
+      "code": "134",
+      "name": "134 - Orange Cove Wireless",
+      "region": "Central Valley Region",
+      "market": "Dinuba District",
+      "manager": "Ofelda Arteaga"
+    },
+    {
+      "code": "251",
+      "name": "251 - Academy",
+      "region": "Central Valley Region",
+      "market": "Dinuba District",
+      "manager": "Ofelda Arteaga"
+    },
+    {
+      "code": "335",
+      "name": "335 - Parlier",
+      "region": "Central Valley Region",
+      "market": "Dinuba District",
+      "manager": "Ofelda Arteaga"
+    },
+    {
+      "code": "338",
+      "name": "338 - Selma",
+      "region": "Central Valley Region",
+      "market": "Dinuba District",
+      "manager": "Ofelda Arteaga"
+    },
+    {
+      "code": "477",
+      "name": "477 - Reedley",
+      "region": "Central Valley Region",
+      "market": "Dinuba District",
+      "manager": "Ofelda Arteaga"
+    },
+    {
+      "code": "478",
+      "name": "478 - Dinuba",
+      "region": "Central Valley Region",
+      "market": "Dinuba District",
+      "manager": "Ofelda Arteaga"
+    },
+    {
+      "code": "482",
+      "name": "482 - El Monte Way",
+      "region": "Central Valley Region",
+      "market": "Dinuba District",
+      "manager": "Ofelda Arteaga"
+    },
+    {
+      "code": "108",
+      "name": "108 - Mooney Wireless",
+      "region": "Central Valley Region",
+      "market": "South Central Valley District",
+      "manager": "Altagarcia Valenzuela"
+    },
+    {
+      "code": "125",
+      "name": "125 - Huron Wireless",
+      "region": "Central Valley Region",
+      "market": "South Central Valley District",
+      "manager": "Altagarcia Valenzuela"
+    },
+    {
+      "code": "244",
+      "name": "244 - Coalinga",
+      "region": "Central Valley Region",
+      "market": "South Central Valley District",
+      "manager": "Altagarcia Valenzuela"
+    },
+    {
+      "code": "246",
+      "name": "246 - Avenal",
+      "region": "Central Valley Region",
+      "market": "South Central Valley District",
+      "manager": "Altagarcia Valenzuela"
+    },
+    {
+      "code": "248",
+      "name": "248 -  N. Santa Maria",
+      "region": "Central Valley Region",
+      "market": "South Central Valley District",
+      "manager": "Altagarcia Valenzuela"
+    },
+    {
+      "code": "466",
+      "name": "466 - Lacey Blvd",
+      "region": "Central Valley Region",
+      "market": "South Central Valley District",
+      "manager": "Altagarcia Valenzuela"
+    },
+    {
+      "code": "467",
+      "name": "467 - Lemoore",
+      "region": "Central Valley Region",
+      "market": "South Central Valley District",
+      "manager": "Altagarcia Valenzuela"
+    },
+    {
+      "code": "470",
+      "name": "470 - Hanford",
+      "region": "Central Valley Region",
+      "market": "South Central Valley District",
+      "manager": "Altagarcia Valenzuela"
+    },
+    {
+      "code": "479",
+      "name": "479 - Cross Ave",
+      "region": "Central Valley Region",
+      "market": "South Central Valley District",
+      "manager": "Altagarcia Valenzuela"
+    },
+    {
+      "code": "481",
+      "name": "481 - Inyo Ave",
+      "region": "Central Valley Region",
+      "market": "South Central Valley District",
+      "manager": "Altagarcia Valenzuela"
+    },
+    {
+      "code": "122",
+      "name": "122 - West Shaw Wireless",
+      "region": "Central Valley Region",
+      "market": "West Fresno District",
+      "manager": "Paola Marquez"
+    },
+    {
+      "code": "123",
+      "name": "123 - Mendota Wireless",
+      "region": "Central Valley Region",
+      "market": "West Fresno District",
+      "manager": "Paola Marquez"
+    },
+    {
+      "code": "129",
+      "name": "129 - Clinton Wireless",
+      "region": "Central Valley Region",
+      "market": "West Fresno District",
+      "manager": "Paola Marquez"
+    },
+    {
+      "code": "324",
+      "name": "324 - Shields",
+      "region": "Central Valley Region",
+      "market": "West Fresno District",
+      "manager": "Paola Marquez"
+    },
+    {
+      "code": "325",
+      "name": "325 - Firebaugh",
+      "region": "Central Valley Region",
+      "market": "West Fresno District",
+      "manager": "Paola Marquez"
+    },
+    {
+      "code": "480",
+      "name": "480 - Ventura Ave",
+      "region": "Central Valley Region",
+      "market": "West Fresno District",
+      "manager": "Paola Marquez"
+    },
+    {
+      "code": "333",
+      "name": "333 - East Shaw",
+      "region": "Central Valley Region",
+      "market": "West Fresno District",
+      "manager": "Paola Marquez"
+    },
+    {
+      "code": "339",
+      "name": "339 - West Ashlan",
+      "region": "Central Valley Region",
+      "market": "West Fresno District",
+      "manager": "Paola Marquez"
+    },
+    {
+      "code": "240",
+      "name": "240 - Golden state",
+      "region": "Central Valley Region",
+      "market": "Golden State District",
+      "manager": "Jocelyn Mancera"
+    },
+    {
+      "code": "107",
+      "name": "107 - Turlock Wireless",
+      "region": "Central Valley Region",
+      "market": "Golden State District",
+      "manager": "Jocelyn Mancera"
+    },
+    {
+      "code": "184",
+      "name": "184 - Modesto",
+      "region": "Central Valley Region",
+      "market": "Golden State District",
+      "manager": "Jocelyn Mancera"
+    },
+    {
+      "code": "302",
+      "name": "302 - McHenry",
+      "region": "Central Valley Region",
+      "market": "Golden State District",
+      "manager": "Jocelyn Mancera"
+    },
+    {
+      "code": "243",
+      "name": "243 - Patterson",
+      "region": "Central Valley Region",
+      "market": "Golden State District",
+      "manager": "Jocelyn Mancera"
+    },
+    {
+      "code": "351",
+      "name": "351 - Manteca",
+      "region": "Central Valley Region",
+      "market": "Golden State District",
+      "manager": "Jocelyn Mancera"
+    },
+    {
+      "code": "154",
+      "name": "154 - Winton Store",
+      "region": "Central Valley Region",
       "market": "Merced District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "manager": "Mildret Sanchez"
     },
     {
-      "store_code": "273",
-      "store_name": "273 - Ukiah",
-      "area_manager": "Muaamar Alagi",
-      "region": "Bay Region",
-      "store_manager": "Diego",
-      "market": "Northern CA District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "code": "102",
+      "name": "102 - Global Wireless",
+      "region": "Central Valley Region",
+      "market": "Merced District",
+      "manager": "Mildret Sanchez"
     },
     {
-      "store_code": "275",
-      "store_name": "275 - San Jose",
-      "area_manager": "Andrea I Elias",
-      "region": "Bay Region",
-      "store_manager": "Brenda Corona",
-      "market": "San Jose District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "code": "103",
+      "name": "103 - Los Banos Wireless",
+      "region": "Central Valley Region",
+      "market": "Merced District",
+      "manager": "Mildret Sanchez"
     },
     {
-      "store_code": "277",
-      "store_name": "277 - San Mateo",
-      "area_manager": "Gabriel Jorge Marques",
-      "region": "Bay Region",
-      "store_manager": "Julio Rafael",
-      "market": "San Francisco District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "code": "104",
+      "name": "104 - Merced Wireless",
+      "region": "Central Valley Region",
+      "market": "Merced District",
+      "manager": "Mildret Sanchez"
     },
     {
-      "store_code": "283",
-      "store_name": "283 - San Jacinto",
-      "area_manager": "Abdulhafez Abdulla",
+      "code": "238",
+      "name": "238 - Atwater",
+      "region": "Central Valley Region",
+      "market": "Merced District",
+      "manager": "Mildret Sanchez"
+    },
+    {
+      "code": "272",
+      "name": "272 - Livingstone",
+      "region": "Central Valley Region",
+      "market": "Merced District",
+      "manager": "Mildret Sanchez"
+    },
+    {
+      "code": "245",
+      "name": "245 - Delhi",
+      "region": "Central Valley Region",
+      "market": "Merced District",
+      "manager": "Mildret Sanchez"
+    },
+    {
+      "code": "239",
+      "name": "239 - Bear Creek",
+      "region": "Central Valley Region",
+      "market": "Merced District",
+      "manager": "Mildret Sanchez"
+    },
+    {
+      "code": "105",
+      "name": "105 - Noble Wireless",
+      "region": "Central Valley Region",
+      "market": "Tulare District",
+      "manager": "Nayeli Robles"
+    },
+    {
+      "code": "106",
+      "name": "106 - Tulare Wireless",
+      "region": "Central Valley Region",
+      "market": "Tulare District",
+      "manager": "Nayeli Robles"
+    },
+    {
+      "code": "172",
+      "name": "172 - Woodlake",
+      "region": "Central Valley Region",
+      "market": "Tulare District",
+      "manager": "Nayeli Robles"
+    },
+    {
+      "code": "306",
+      "name": "306 - Bakersfield",
+      "region": "Central Valley Region",
+      "market": "Tulare District",
+      "manager": "Nayeli Robles"
+    },
+    {
+      "code": "468",
+      "name": "468 - Porterville Plaza",
+      "region": "Central Valley Region",
+      "market": "Tulare District",
+      "manager": "Nayeli Robles"
+    },
+    {
+      "code": "469",
+      "name": "469 - Porterville Cross Roads",
+      "region": "Central Valley Region",
+      "market": "Tulare District",
+      "manager": "Nayeli Robles"
+    },
+    {
+      "code": "130",
+      "name": "130 - Ashlen Wireless",
+      "region": "Central Valley Region",
+      "market": "Lindsay District",
+      "manager": "Khaled Abdullah"
+    },
+    {
+      "code": "137",
+      "name": "137 - Earlimart Wireless",
+      "region": "Central Valley Region",
+      "market": "Lindsay District",
+      "manager": "Khaled Abdullah"
+    },
+    {
+      "code": "326",
+      "name": "326 - Chestnut Ave",
+      "region": "Central Valley Region",
+      "market": "Lindsay District",
+      "manager": "Khaled Abdullah"
+    },
+    {
+      "code": "402",
+      "name": "402 - CA 65 Lindsay",
+      "region": "Central Valley Region",
+      "market": "Lindsay District",
+      "manager": "Khaled Abdullah"
+    },
+    {
+      "code": "173",
+      "name": "173 - Beaumont",
       "region": "South Region",
-      "store_manager": "Jessice",
       "market": "Greater LA District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "manager": "Abdulhafez Abdulla"
     },
     {
-      "store_code": "284",
-      "store_name": "284 - East San Leandro",
-      "area_manager": "Maria Rodriguez",
-      "region": "Bay Region",
-      "store_manager": "Irma Maribel",
-      "market": "East Bay District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "286",
-      "store_name": "286 - Woodburn",
-      "area_manager": "Dalia Ortega Hernandez",
+      "code": "179",
+      "name": "179 - Hemet",
       "region": "South Region",
-      "store_manager": "Daniela",
-      "market": "North Pacific District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "market": "Greater LA District",
+      "manager": "Abdulhafez Abdulla"
     },
     {
-      "store_code": "287",
-      "store_name": "287 - Mount Hood",
-      "area_manager": "Dalia Ortega Hernandez",
+      "code": "181",
+      "name": "181 - Perris",
       "region": "South Region",
-      "store_manager": "Dalia",
-      "market": "North Pacific District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "market": "Greater LA District",
+      "manager": "Abdulhafez Abdulla"
     },
     {
-      "store_code": "297",
-      "store_name": "297 - Monterey Rd",
-      "area_manager": "Andrea I Elias",
-      "region": "Bay Region",
-      "store_manager": "Fernando Jose",
-      "market": "San Jose District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "302",
-      "store_name": "302 - McHenry",
-      "area_manager": "Jocelyn Mancera",
-      "region": "Central Valley Region",
-      "store_manager": "Britany",
-      "market": "Golden State District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "306",
-      "store_name": "306 - Bakersfield",
-      "area_manager": "Nayeli Robles",
-      "region": "Central Valley Region",
-      "store_manager": "Mirka Franco",
-      "market": "Tulare District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "307",
-      "store_name": "307 - N. Cedar",
-      "area_manager": "Ana Karen",
-      "region": "Central Valley Region",
-      "store_manager": "NoManager",
-      "market": "East Fresno District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "317",
-      "store_name": "317 - East Palo Alto",
-      "area_manager": "Andrea I Elias",
-      "region": "Bay Region",
-      "store_manager": "Noemy EsmeraldaGomez Barrientos",
-      "market": "San Jose District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "324",
-      "store_name": "324 - Shields",
-      "area_manager": "Paola Marquez",
-      "region": "Central Valley Region",
-      "store_manager": "Mohammad AL Sumiri",
-      "market": "West Fresno District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "326",
-      "store_name": "326 - Chestnut Ave",
-      "area_manager": "Khaled Abdullah",
-      "region": "Central Valley Region",
-      "store_manager": "Khaled Abdullah",
-      "market": "Lindsay District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "328",
-      "store_name": "328 - East Shields",
-      "area_manager": "Ana Karen",
-      "region": "Central Valley Region",
-      "store_manager": "No manager",
-      "market": "East Fresno District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "330",
-      "store_name": "330 - First St",
-      "area_manager": "Ana Karen",
-      "region": "Central Valley Region",
-      "store_manager": "Miguel Partida",
-      "market": "East Fresno District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "331",
-      "store_name": "331 - Gonzales",
-      "area_manager": "Abrianna Rodriguez",
-      "region": "Bay Region",
-      "store_manager": "Hailey Rodriguez",
-      "market": "Salinas District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "332",
-      "store_name": "332 - Pinedale",
-      "area_manager": "Ana Karen",
-      "region": "Central Valley Region",
-      "store_manager": "NoManager",
-      "market": "East Fresno District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "333",
-      "store_name": "333 - East Shaw",
-      "area_manager": "Paola Marquez",
-      "region": "Central Valley Region",
-      "store_manager": "Maria Espinoza",
-      "market": "West Fresno District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "335",
-      "store_name": "335 - Parlier",
-      "area_manager": "Ofelda Arteaga",
-      "region": "Central Valley Region",
-      "store_manager": "Paola",
-      "market": "Dinuba District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "336",
-      "store_name": "336 - Williams Rd",
-      "area_manager": "Amir Bello",
-      "region": "Bay Region",
-      "store_manager": "Ayelin Santiago",
-      "market": "Northern Salinas District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "337",
-      "store_name": "337 - Davis Rd",
-      "area_manager": "Amir Bello",
-      "region": "Bay Region",
-      "store_manager": "Stephanie Santos",
-      "market": "Northern Salinas District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "338",
-      "store_name": "338 - Selma",
-      "area_manager": "Ofelda Arteaga",
-      "region": "Central Valley Region",
-      "store_manager": "Maria",
-      "market": "Dinuba District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "339",
-      "store_name": "339 - West Ashlan",
-      "area_manager": "Paola Marquez",
-      "region": "Central Valley Region",
-      "store_manager": "Rosario Rodriguez",
-      "market": "West Fresno District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "340",
-      "store_name": "340 -  Kerman",
-      "area_manager": "Ana Karen",
-      "region": "Central Valley Region",
-      "store_manager": "Enrique",
-      "market": "East Fresno District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "342",
-      "store_name": "342 - Greenfield",
-      "area_manager": "Abrianna Rodriguez",
-      "region": "Bay Region",
-      "store_manager": "Daniela",
-      "market": "Salinas District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "343",
-      "store_name": "343 - Boronda Rd",
-      "area_manager": "Amir Bello",
-      "region": "Bay Region",
-      "store_manager": "Stephanie Santos",
-      "market": "Northern Salinas District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "344",
-      "store_name": "344 - Madera Ave",
-      "area_manager": "Ana Karen",
-      "region": "Central Valley Region",
-      "store_manager": "Enrique",
-      "market": "East Fresno District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "346",
-      "store_name": "346 - Petaluma",
-      "area_manager": "Muaamar Alagi",
-      "region": "Bay Region",
-      "store_manager": "Joanna Michel",
-      "market": "Northern CA District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "347",
-      "store_name": "347 - Santa Rosa",
-      "area_manager": "Muaamar Alagi",
-      "region": "Bay Region",
-      "store_manager": "Jeralyn Rodriguez Vasquez",
-      "market": "Northern CA District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "351",
-      "store_name": "351 - Manteca",
-      "area_manager": "Jocelyn Mancera",
-      "region": "Central Valley Region",
-      "store_manager": "Sandra",
-      "market": "Golden State District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "369",
-      "store_name": "369 - Bedford Plaza",
-      "area_manager": "Maria Rodriguez",
-      "region": "Bay Region",
-      "store_manager": "Amayrani",
-      "market": "East Bay District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "395",
-      "store_name": "395 - 4489 Mission",
-      "area_manager": "Gabriel Jorge Marques",
-      "region": "Bay Region",
-      "store_manager": "Wendy Lorena",
-      "market": "San Francisco District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "396",
-      "store_name": "396 - San Bruno",
-      "area_manager": "Gabriel Jorge Marques",
-      "region": "Bay Region",
-      "store_manager": "Claudia M",
-      "market": "San Francisco District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "402",
-      "store_name": "402 - CA 65 Lindsay",
-      "area_manager": "Khaled Abdullah",
-      "region": "Central Valley Region",
-      "store_manager": "Khaled Abdullah",
-      "market": "Lindsay District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "420",
-      "store_name": "420 - San Rafael",
-      "area_manager": "Muaamar Alagi",
-      "region": "Bay Region",
-      "store_manager": "Muneer",
-      "market": "Northern CA District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "435",
-      "store_name": "435 - Parkway",
-      "area_manager": "Maria Rodriguez",
-      "region": "Bay Region",
-      "store_manager": "No Manager",
-      "market": "East Bay District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "454",
-      "store_name": "454 - Mission Street San Francisco",
-      "area_manager": "Gabriel Jorge Marques",
-      "region": "Bay Region",
-      "store_manager": "Joaquin Omar",
-      "market": "San Francisco District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "455",
-      "store_name": "455 - Willow St",
-      "area_manager": "Andrea I Elias",
-      "region": "Bay Region",
-      "store_manager": "Leslie Daniela",
-      "market": "San Jose District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "457",
-      "store_name": "457 - South San Francisco",
-      "area_manager": "Gabriel Jorge Marques",
-      "region": "Bay Region",
-      "store_manager": "Ammar Yasser",
-      "market": "San Francisco District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "459",
-      "store_name": "459 - Fairfield St_Eureka",
-      "area_manager": "Muaamar Alagi",
-      "region": "Bay Region",
-      "store_manager": "Abdulrahman Adnan",
-      "market": "Northern CA District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "461",
-      "store_name": "461 - Holbrook",
-      "area_manager": "Brenda Encizo",
+      "code": "259",
+      "name": "259 - Desert Hot Springs",
       "region": "South Region",
-      "store_manager": "NoManager",
+      "market": "Greater LA District",
+      "manager": "Abdulhafez Abdulla"
+    },
+    {
+      "code": "283",
+      "name": "283 - San Jacinto",
+      "region": "South Region",
+      "market": "Greater LA District",
+      "manager": "Abdulhafez Abdulla"
+    },
+    {
+      "code": "138",
+      "name": "138 - Blythe",
+      "region": "South Region",
+      "market": "Greater LA District",
+      "manager": "Abdulhafez Abdulla"
+    },
+    {
+      "code": "141",
+      "name": "141 - Mecca",
+      "region": "South Region",
+      "market": "Greater LA District",
+      "manager": "Abdulhafez Abdulla"
+    },
+    {
+      "code": "188",
+      "name": "188 - Indio",
+      "region": "South Region",
+      "market": "Greater LA District",
+      "manager": "Abdulhafez Abdulla"
+    },
+    {
+      "code": "357",
+      "name": "357 - Winslow",
+      "region": "South Region",
       "market": "Navajo District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "manager": "Brenda Encizo"
     },
     {
-      "store_code": "463",
-      "store_name": "463 - La Plaza Market",
-      "area_manager": "Andrea I Elias",
-      "region": "Bay Region",
-      "store_manager": "Jessica Mariah",
-      "market": "San Jose District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "465",
-      "store_name": "465 - Kayenta",
-      "area_manager": "Brenda Encizo",
+      "code": "362",
+      "name": "362 - Tuba City",
       "region": "South Region",
-      "store_manager": "Craig",
       "market": "Navajo District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "manager": "Brenda Encizo"
     },
     {
-      "store_code": "467",
-      "store_name": "467 - Lemoore",
-      "area_manager": "Altagarcia Valenzuela",
-      "region": "Central Valley Region",
-      "store_manager": "No Manager",
-      "market": "South Central Valley District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "code": "461",
+      "name": "461 - Holbrook",
+      "region": "South Region",
+      "market": "Navajo District",
+      "manager": "Brenda Encizo"
     },
     {
-      "store_code": "469",
-      "store_name": "469 - Porterville Cross Roads",
-      "area_manager": "Nayeli Robles",
-      "region": "Central Valley Region",
-      "store_manager": "Jasmin Dominguez",
-      "market": "Tulare District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "code": "465",
+      "name": "465 - Kayenta",
+      "region": "South Region",
+      "market": "Navajo District",
+      "manager": "Brenda Encizo"
     },
     {
-      "store_code": "470",
-      "store_name": "470 - Hanford",
-      "area_manager": "Altagarcia Valenzuela",
-      "region": "Central Valley Region",
-      "store_manager": "No Manager",
-      "market": "South Central Valley District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "code": "142",
+      "name": "142 - New Lemon Grove",
+      "region": "South Region",
+      "market": "San Diego District",
+      "manager": "Paulina Arciniega"
     },
     {
-      "store_code": "473",
-      "store_name": "473 - Geneva Ave",
-      "area_manager": "Gabriel Jorge Marques",
+      "code": "146",
+      "name": "146 - N Santa Fe",
+      "region": "South Region",
+      "market": "San Diego District",
+      "manager": "Paulina Arciniega"
+    },
+    {
+      "code": "148",
+      "name": "148 - Calexico",
+      "region": "South Region",
+      "market": "San Diego District",
+      "manager": "Paulina Arciniega"
+    },
+    {
+      "code": "150",
+      "name": "150 - 54TH",
+      "region": "South Region",
+      "market": "San Diego District",
+      "manager": "Paulina Arciniega"
+    },
+    {
+      "code": "151",
+      "name": "151 - El Cajon",
+      "region": "South Region",
+      "market": "San Diego District",
+      "manager": "Paulina Arciniega"
+    },
+    {
+      "code": "152",
+      "name": "152 - San Marcos",
+      "region": "South Region",
+      "market": "San Diego District",
+      "manager": "Paulina Arciniega"
+    },
+    {
+      "code": "156",
+      "name": "156 - East ValleyPrkwy",
+      "region": "South Region",
+      "market": "San Diego District",
+      "manager": "Paulina Arciniega"
+    },
+    {
+      "code": "157",
+      "name": "157 - El Centro Store",
+      "region": "South Region",
+      "market": "San Diego District",
+      "manager": "Paulina Arciniega"
+    },
+    {
+      "code": "159",
+      "name": "159 - Highland",
+      "region": "South Region",
+      "market": "San Diego District",
+      "manager": "Paulina Arciniega"
+    },
+    {
+      "code": "162",
+      "name": "162 - Mira Mesa",
+      "region": "South Region",
+      "market": "San Diego District",
+      "manager": "Paulina Arciniega"
+    },
+    {
+      "code": "421",
+      "name": "421 - Cherokee University",
+      "region": "South Region",
+      "market": "San Diego District",
+      "manager": "Paulina Arciniega"
+    },
+    {
+      "code": "422",
+      "name": "422 - 43RD Street",
+      "region": "South Region",
+      "market": "San Diego District",
+      "manager": "Paulina Arciniega"
+    },
+    {
+      "code": "252",
+      "name": "252 - Independence",
+      "region": "South Region",
+      "market": "North Pacific District",
+      "manager": "Dalia Ortega Hernandez"
+    },
+    {
+      "code": "286",
+      "name": "286 - Woodburn",
+      "region": "South Region",
+      "market": "North Pacific District",
+      "manager": "Dalia Ortega Hernandez"
+    },
+    {
+      "code": "287",
+      "name": "287 - Mount Hood",
+      "region": "South Region",
+      "market": "North Pacific District",
+      "manager": "Dalia Ortega Hernandez"
+    },
+    {
+      "code": "273",
+      "name": "273 - Ukiah",
       "region": "Bay Region",
-      "store_manager": "Tomas Salvador",
-      "market": "San Francisco District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "474",
-      "store_name": "474 - Internation Blvd",
-      "area_manager": "Maria Rodriguez",
-      "region": "Bay Region",
-      "store_manager": "Jessica Paola",
-      "market": "East Bay District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
-    },
-    {
-      "store_code": "475",
-      "store_name": "475 - Rohnert Park",
-      "area_manager": "Muaamar Alagi",
-      "region": "Bay Region",
-      "store_manager": "No Manager",
       "market": "Northern CA District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "manager": "Muaamar Alagi"
     },
     {
-      "store_code": "478",
-      "store_name": "478 - Dinuba",
-      "area_manager": "Ofelda Arteaga",
-      "region": "Central Valley Region",
-      "store_manager": "Sergio Mendoza",
-      "market": "Dinuba District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "code": "346",
+      "name": "346 - Petaluma",
+      "region": "Bay Region",
+      "market": "Northern CA District",
+      "manager": "Muaamar Alagi"
     },
     {
-      "store_code": "479",
-      "store_name": "479 - Cross Ave",
-      "area_manager": "Altagarcia Valenzuela",
-      "region": "Central Valley Region",
-      "store_manager": "No Manager",
-      "market": "South Central Valley District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "code": "347",
+      "name": "347 - Santa Rosa",
+      "region": "Bay Region",
+      "market": "Northern CA District",
+      "manager": "Muaamar Alagi"
     },
     {
-      "store_code": "480",
-      "store_name": "480 - Ventura Ave",
-      "area_manager": "Paola Marquez",
-      "region": "Central Valley Region",
-      "store_manager": "Ayman Alghazali",
-      "market": "West Fresno District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "code": "401",
+      "name": "401 - Lakeport",
+      "region": "Bay Region",
+      "market": "Northern CA District",
+      "manager": "Muaamar Alagi"
     },
     {
-      "store_code": "481",
-      "store_name": "481 - Inyo Ave",
-      "area_manager": "Altagarcia Valenzuela",
-      "region": "Central Valley Region",
-      "store_manager": "No Manager",
-      "market": "South Central Valley District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "code": "420",
+      "name": "420 - San Rafael",
+      "region": "Bay Region",
+      "market": "Northern CA District",
+      "manager": "Muaamar Alagi"
     },
     {
-      "store_code": "482",
-      "store_name": "482 - El Monte Way",
-      "area_manager": "Ofelda Arteaga",
-      "region": "Central Valley Region",
-      "store_manager": "No Manager",
-      "market": "Dinuba District",
-      "activations": 0,
-      "voice": 0,
-      "home_internet": 0,
-      "watch": 0,
-      "data": 0
+      "code": "459",
+      "name": "459 - Fairfield St_Eureka",
+      "region": "Bay Region",
+      "market": "Northern CA District",
+      "manager": "Muaamar Alagi"
+    },
+    {
+      "code": "464",
+      "name": "464 - Lakeshore Dr.",
+      "region": "Bay Region",
+      "market": "Northern CA District",
+      "manager": "Muaamar Alagi"
+    },
+    {
+      "code": "475",
+      "name": "475 - Rohnert Park",
+      "region": "Bay Region",
+      "market": "Northern CA District",
+      "manager": "Muaamar Alagi"
+    },
+    {
+      "code": "334",
+      "name": "334 - Salinas",
+      "region": "Bay Region",
+      "market": "Northern Salinas District",
+      "manager": "Amir Bello"
+    },
+    {
+      "code": "336",
+      "name": "336 - Williams Rd",
+      "region": "Bay Region",
+      "market": "Northern Salinas District",
+      "manager": "Amir Bello"
+    },
+    {
+      "code": "337",
+      "name": "337 - Davis Rd",
+      "region": "Bay Region",
+      "market": "Northern Salinas District",
+      "manager": "Amir Bello"
+    },
+    {
+      "code": "343",
+      "name": "343 - Boronda Rd",
+      "region": "Bay Region",
+      "market": "Northern Salinas District",
+      "manager": "Amir Bello"
+    },
+    {
+      "code": "136",
+      "name": "136 - King City Wireless",
+      "region": "Bay Region",
+      "market": "Salinas District",
+      "manager": "Abrianna Rodriguez"
+    },
+    {
+      "code": "331",
+      "name": "331 - Gonzales",
+      "region": "Bay Region",
+      "market": "Salinas District",
+      "manager": "Abrianna Rodriguez"
+    },
+    {
+      "code": "342",
+      "name": "342 - Greenfield",
+      "region": "Bay Region",
+      "market": "Salinas District",
+      "manager": "Abrianna Rodriguez"
+    },
+    {
+      "code": "260",
+      "name": "260 - San Pablo",
+      "region": "Bay Region",
+      "market": "East Bay District",
+      "manager": "Maria Rodriguez"
+    },
+    {
+      "code": "284",
+      "name": "284 - East San Leandro",
+      "region": "Bay Region",
+      "market": "East Bay District",
+      "manager": "Maria Rodriguez"
+    },
+    {
+      "code": "369",
+      "name": "369 - Bedford Plaza",
+      "region": "Bay Region",
+      "market": "East Bay District",
+      "manager": "Maria Rodriguez"
+    },
+    {
+      "code": "435",
+      "name": "435 - Parkway",
+      "region": "Bay Region",
+      "market": "East Bay District",
+      "manager": "Maria Rodriguez"
+    },
+    {
+      "code": "474",
+      "name": "474 - Internation Blvd",
+      "region": "Bay Region",
+      "market": "East Bay District",
+      "manager": "Maria Rodriguez"
+    },
+    {
+      "code": "277",
+      "name": "277 - San Mateo",
+      "region": "Bay Region",
+      "market": "San Francisco District",
+      "manager": "Gabriel Jorge Marques"
+    },
+    {
+      "code": "366",
+      "name": "366 - San Fran Mission",
+      "region": "Bay Region",
+      "market": "San Francisco District",
+      "manager": "Gabriel Jorge Marques"
+    },
+    {
+      "code": "383",
+      "name": "383 - Daly City",
+      "region": "Bay Region",
+      "market": "San Francisco District",
+      "manager": "Gabriel Jorge Marques"
+    },
+    {
+      "code": "395",
+      "name": "395 - 4489 Mission",
+      "region": "Bay Region",
+      "market": "San Francisco District",
+      "manager": "Gabriel Jorge Marques"
+    },
+    {
+      "code": "396",
+      "name": "396 - San Bruno",
+      "region": "Bay Region",
+      "market": "San Francisco District",
+      "manager": "Gabriel Jorge Marques"
+    },
+    {
+      "code": "457",
+      "name": "457 - South San Francisco",
+      "region": "Bay Region",
+      "market": "San Francisco District",
+      "manager": "Gabriel Jorge Marques"
+    },
+    {
+      "code": "454",
+      "name": "454 - Mission Street San Francisco",
+      "region": "Bay Region",
+      "market": "San Francisco District",
+      "manager": "Gabriel Jorge Marques"
+    },
+    {
+      "code": "473",
+      "name": "473 - Geneva Ave",
+      "region": "Bay Region",
+      "market": "San Francisco District",
+      "manager": "Gabriel Jorge Marques"
+    },
+    {
+      "code": "275",
+      "name": "275 - San Jose",
+      "region": "Bay Region",
+      "market": "San Jose District",
+      "manager": "Andrea I Elias"
+    },
+    {
+      "code": "297",
+      "name": "297 - Monterey Rd",
+      "region": "Bay Region",
+      "market": "San Jose District",
+      "manager": "Andrea I Elias"
+    },
+    {
+      "code": "317",
+      "name": "317 - East Palo Alto",
+      "region": "Bay Region",
+      "market": "San Jose District",
+      "manager": "Andrea I Elias"
+    },
+    {
+      "code": "455",
+      "name": "455 - Willow St",
+      "region": "Bay Region",
+      "market": "San Jose District",
+      "manager": "Andrea I Elias"
+    },
+    {
+      "code": "463",
+      "name": "463 - La Plaza Market",
+      "region": "Bay Region",
+      "market": "San Jose District",
+      "manager": "Andrea I Elias"
+    },
+    {
+      "code": "462",
+      "name": "462 - Sunnyvale",
+      "region": "Bay Region",
+      "market": "San Jose District",
+      "manager": "Andrea I Elias"
     }
   ]
 }
